@@ -100,7 +100,6 @@ permalink: /albums/
           </div>
           <div class="album-score r{% if key == "none" %}n{% else %}{{ key }}{% endif %}" title="{{ label }}">
             {% if key == "none" %}<span>–</span>{% else %}<span>{{ a.rating }}</span>{% endif %}
-            <small>{{ label }}</small>
           </div>
         </li>
         {% endfor %}
@@ -522,7 +521,7 @@ permalink: /albums/
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    width: 5.5rem;
+    width: 2.5rem;
     padding: .3rem 0;
     border-radius: 8px;
     line-height: 1.1;
@@ -532,17 +531,6 @@ permalink: /albums/
     font-weight: 700;
     font-size: 1.05rem;
     font-variant-numeric: tabular-nums;
-  }
-
-  .album-score small {
-    font-size: .68rem;
-    text-align: center;
-  }
-
-  @media (max-width:480px) {
-    .album-score {
-      width: 4.6rem;
-    }
   }
 </style>
 
