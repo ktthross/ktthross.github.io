@@ -12,3 +12,8 @@ __pycache__/
 
 # Spotify playlist export used to populate _data/albums.yml
 /2025Dec-2026Nov.csv
+
+# Year-end lists gathered for analysis: third-party data stays local, scripts are tracked
+/_eoy_lists/*.csv
+/_eoy_lists/lists_*.json
+/_eoy_lists/cache/

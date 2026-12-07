@@ -1,0 +1,555 @@
+---
+layout: default
+title: Year-End Lists
+permalink: /albums/year-end-lists/
+---
+
+<div class="yel">
+  <p class="yel-eyebrow">Critics' lists, <span data-f="span"></span></p>
+  <h1 class="yel-title">What happens after you make a year-end list?</h1>
+  <p class="yel-lede">
+    Every December, publications rank the year's best albums. I pulled
+    <b data-f="n_lists"></b> of those lists, <b data-f="n_entries"></b> picks in all, to see how much they agree
+    with each other and how often an artist gets back on one.
+  </p>
+
+  <div class="yel-tiles">
+    <div class="yel-tile"><div class="yel-num" data-f="album_on_another"></div><div class="yel-cap">of listed albums are on more than one list that year</div></div>
+    <div class="yel-tile"><div class="yel-num" data-f="slot_on_another"></div><div class="yel-cap">of list spots go to an album another list picked too</div></div>
+    <div class="yel-tile"><div class="yel-num" data-f="return_10"></div><div class="yel-cap">of listed artists are back on a list within ten years</div></div>
+  </div>
+
+  <h2 class="yel-section"><span>Part one</span>The same year</h2>
+
+  <section class="yel-card">
+    <h3>If one publication ranks an album, is it on another list too?</h3>
+    <p class="yel-sub">Share of ranked picks that also appear on at least one other list that year, by where the pick was ranked.</p>
+    <ul class="yel-meters" data-chart="by_rank"></ul>
+  </section>
+
+  <section class="yel-card">
+    <h3>How many lists does an album land on?</h3>
+    <p class="yel-sub">Share of all <span data-f="n_albums"></span> listed albums, by how many of that year's lists named them.</p>
+    <ul class="yel-meters" data-chart="list_counts"></ul>
+  </section>
+
+  <section class="yel-card">
+    <h3>The album critics agreed on most, each year</h3>
+    <p class="yel-sub">The album on the most lists, and the share of that year's lists that named it.</p>
+    <ul class="yel-meters yel-stacked" data-chart="consensus"></ul>
+  </section>
+
+  <h2 class="yel-section"><span>Part two</span>Later years</h2>
+
+  <section class="yel-card">
+    <h3>How long until an artist is back on a list?</h3>
+    <p class="yel-sub">Share of listed artists who make any list again, by how many years you wait.</p>
+    <div class="yel-curve" data-chart="return_within"></div>
+    <details class="yel-table"><summary>Show the numbers</summary><table></table></details>
+  </section>
+
+  <section class="yel-card">
+    <h3>What are the odds of a 2nd, 3rd, 4th time?</h3>
+    <p class="yel-sub">Of artists who reached each step, the share who made a list in another year within the following five. The 2nd time is the hard one.</p>
+    <ul class="yel-meters" data-chart="next_time"></ul>
+  </section>
+
+  <section class="yel-card">
+    <h3>How far do artists get?</h3>
+    <p class="yel-sub">Artists first listed between <span data-f="first_year"></span> and <span data-f="reach_through"></span>: the share who have made lists in this many different years since.</p>
+    <ul class="yel-meters" data-chart="reach"></ul>
+  </section>
+
+  <section class="yel-card">
+    <h3>Does a big year predict a return?</h3>
+    <p class="yel-sub">Share of artists back on a list within five years, by how many lists they made the first time around.</p>
+    <ul class="yel-meters" data-chart="by_strength"></ul>
+  </section>
+
+  <section class="yel-card">
+    <h3>The regulars</h3>
+    <p class="yel-sub">Artists who made at least one list in the most years, out of <span data-f="n_years"></span>.</p>
+    <ul class="yel-meters yel-wide-label" data-chart="most_years"></ul>
+  </section>
+
+  <p class="yel-foot">
+    Lists come from <a href="https://www.yearendlists.com/">yearendlists.com</a>, which transcribes each publication's list:
+    between 37 and 138 a year, including individual critics. Odds cover <span data-f="span"></span>;
+    <span data-f="partial"></span> “Back on a list” means the artist appears on any list in a later year, so it only counts years that have that much follow-up.
+    An artist's first appearance here may not be their first ever, since the lists start in <span data-f="first_year"></span>.
+  </p>
+
+  <div class="yel-tip" hidden></div>
+</div>
+
+<script type="application/json" id="yel-data">{{ site.data.year_end_stats | jsonify }}</script>
+
+<style>
+  .yel {
+    --ink: #191919;
+    --ink-2: #666666;
+    --grid: #e7e7e7;
+    --axis: #c2c2c2;
+    --line: rgba(11, 11, 11, .10);
+    --fill: #257de0;
+    --track: #e6f0fc;
+    --wash: #f4f8fe;
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    max-width: 46rem;
+  }
+
+  .yel [hidden] {
+    display: none !important;
+  }
+
+  .yel-eyebrow,
+  .yel-section span {
+    display: block;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--fill);
+    margin: 0 0 .35rem;
+  }
+
+  .yel-title {
+    font-size: clamp(1.7rem, 5vw, 2.4rem);
+    line-height: 1.1;
+    letter-spacing: -.02em;
+    font-weight: 700;
+    margin: 0 0 .75rem;
+  }
+
+  .yel-lede {
+    font-size: 1.05rem;
+    line-height: 1.55;
+    color: var(--ink-2);
+    margin: 0 0 1.5rem;
+  }
+
+  .yel-lede b {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  .yel-tiles {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .75rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .yel-tile {
+    background: var(--wash);
+    border-radius: 14px;
+    padding: 1.1rem 1.1rem 1rem;
+  }
+
+  .yel-num {
+    font-size: clamp(2rem, 6vw, 2.9rem);
+    font-weight: 700;
+    letter-spacing: -.03em;
+    line-height: 1;
+    margin-bottom: .5rem;
+  }
+
+  .yel-cap {
+    font-size: .88rem;
+    line-height: 1.35;
+    color: var(--ink-2);
+  }
+
+  .yel-section {
+    font-size: 1.45rem;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    margin: 2.5rem 0 1rem;
+  }
+
+  .yel-card {
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.25rem 1.25rem 1rem;
+    margin-bottom: 1rem;
+    background: #fff;
+  }
+
+  .yel-card h3 {
+    font-size: 1.08rem;
+    font-weight: 650;
+    line-height: 1.3;
+    margin: 0 0 .25rem;
+  }
+
+  .yel-sub {
+    font-size: .88rem;
+    line-height: 1.45;
+    color: var(--ink-2);
+    margin: 0 0 1rem;
+    max-width: 36rem;
+  }
+
+  /* Meter list: a name, a bar and a figure per row, bars aligned. */
+  .yel-meters {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .yel-meters li {
+    display: grid;
+    grid-template-columns: 8.5rem minmax(0, 1fr) 3.4rem;
+    align-items: center;
+    column-gap: .75rem;
+    padding: .42rem .5rem;
+    margin: 0 -.5rem;
+    border-radius: 8px;
+    font-size: .92rem;
+    outline: none;
+  }
+
+  .yel-wide-label li {
+    grid-template-columns: 11rem minmax(0, 1fr) 4.6rem;
+  }
+
+  .yel-meters li:hover,
+  .yel-meters li:focus-visible {
+    background: var(--wash);
+  }
+
+  .yel-meters li:focus-visible {
+    box-shadow: 0 0 0 2px var(--fill);
+  }
+
+  .yel-name {
+    color: var(--ink);
+    overflow-wrap: anywhere;
+  }
+
+  .yel-name small {
+    display: block;
+    font-size: .82rem;
+    color: var(--ink-2);
+  }
+
+  .yel-track {
+    height: 10px;
+    border-radius: 999px;
+    background: var(--track);
+    overflow: hidden;
+  }
+
+  .yel-fill {
+    display: block;
+    height: 100%;
+    min-width: 4px;
+    width: 0;
+    border-radius: 999px;
+    background: var(--fill);
+    transition: width .9s cubic-bezier(.2, .8, .2, 1);
+  }
+
+  .yel-val {
+    text-align: right;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Stacked rows: the name gets its own line above the bar. */
+  .yel-stacked li {
+    grid-template-columns: minmax(0, 1fr) 3.4rem;
+    row-gap: .3rem;
+    padding-top: .5rem;
+    padding-bottom: .55rem;
+  }
+
+  .yel-stacked .yel-name {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 .6rem;
+    align-items: baseline;
+  }
+
+  .yel-stacked .yel-name b {
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .yel-stacked .yel-name small {
+    display: inline;
+    font-size: .9rem;
+  }
+
+  @media (max-width: 560px) {
+    .yel-tiles {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .yel-meters li,
+    .yel-wide-label li {
+      grid-template-columns: minmax(0, 1fr) 4.6rem;
+      row-gap: .3rem;
+    }
+
+    .yel-meters .yel-name {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .yel-curve svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    font-size: 12px;
+  }
+
+  .yel-curve text {
+    fill: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .yel-curve .lbl {
+    fill: var(--ink);
+    font-weight: 600;
+    font-size: 13px;
+  }
+
+  .yel-curve .grid {
+    stroke: var(--grid);
+  }
+
+  .yel-curve .axis {
+    stroke: var(--axis);
+  }
+
+  .yel-curve .area {
+    fill: var(--fill);
+    opacity: .1;
+  }
+
+  .yel-curve .ln {
+    fill: none;
+    stroke: var(--fill);
+    stroke-width: 2;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+
+  .yel-curve .dot {
+    fill: var(--fill);
+    stroke: #fff;
+    stroke-width: 2;
+  }
+
+  .yel-curve .cross {
+    stroke: var(--axis);
+  }
+
+  .yel-table {
+    margin-top: .5rem;
+    font-size: .85rem;
+    color: var(--ink-2);
+  }
+
+  .yel-table summary {
+    cursor: pointer;
+  }
+
+  .yel table {
+    width: auto;
+    border: 0;
+    border-collapse: collapse;
+    margin: .5rem 0 0;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .yel th,
+  .yel td {
+    border: 0;
+    background: none;
+    padding: .1rem 1rem .1rem 0;
+    text-align: right;
+  }
+
+  .yel th {
+    font-weight: 600;
+  }
+
+  .yel tr:nth-child(even) {
+    background: none;
+  }
+
+  .yel-foot {
+    font-size: .82rem;
+    line-height: 1.5;
+    color: var(--ink-2);
+    margin: 1.5rem 0 0;
+  }
+
+  .yel-tip {
+    position: fixed;
+    z-index: 10;
+    pointer-events: none;
+    max-width: 16rem;
+    padding: .45rem .65rem;
+    border-radius: 8px;
+    background: #191919;
+    color: #efefef;
+    font-size: .8rem;
+    line-height: 1.35;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, .18);
+  }
+
+  .yel-tip b {
+    display: block;
+    color: #fff;
+    font-size: .95rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .yel-fill {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  (function () {
+    var root = document.querySelector('.yel');
+    var D = JSON.parse(document.getElementById('yel-data').textContent);
+    if (!root || !D) return;
+    function el(tag, cls, text) {
+      var e = document.createElement(tag);
+      if (cls) e.className = cls;
+      if (text != null) e.textContent = text;
+      return e;
+    }
+    function num(n) { return Number(n).toLocaleString('en-US'); }
+    function pc(v) { return (v >= 10 ? Math.round(v) : v.toFixed(1)) + '%'; }
+
+    // Headline figures and the bits of copy that depend on the data.
+    var facts = {
+      span: D.first_year + '–' + D.last_year,
+      n_lists: num(D.n_lists),
+      n_entries: num(D.n_entries),
+      n_albums: num(D.n_albums),
+      n_years: D.last_year - D.first_year + 1,
+      first_year: D.first_year,
+      reach_through: D.reach_cohort.through,
+      album_on_another: pc(D.album_on_another),
+      slot_on_another: pc(D.slot_on_another),
+      return_10: pc(D.return_within[D.return_within.length - 1].pct),
+      partial: D.partial_year ? D.partial_year + ' is left out of them because its lists are still coming in.' : ''
+    };
+    Array.prototype.forEach.call(root.querySelectorAll('[data-f]'), function (e) { e.textContent = facts[e.getAttribute('data-f')]; });
+
+    // One tooltip for every chart; the same text is each row's accessible label.
+    var tip = root.querySelector('.yel-tip');
+    function showTip(head, body, x, y) {
+      tip.textContent = '';
+      tip.appendChild(el('b', '', head));
+      tip.appendChild(document.createTextNode(body));
+      tip.hidden = false;
+      var w = tip.offsetWidth, h = tip.offsetHeight;
+      tip.style.left = Math.max(8, Math.min(x + 14, window.innerWidth - w - 8)) + 'px';
+      tip.style.top = (y + 18 + h > window.innerHeight ? y - h - 12 : y + 18) + 'px';
+    }
+    function hideTip() { tip.hidden = true; }
+
+    var detail = {
+      by_rank: function (r) { return 'of ' + num(r.n) + ' picks ranked ' + r.label + ' are on another list'; },
+      list_counts: function (r) { return num(r.n) + ' albums'; },
+      consensus: function (r) { return r.name + ': on ' + r.lists + ' of ' + r.of + ' lists'; },
+      next_time: function (r) { return 'of ' + num(r.n) + ' artists who got that far'; },
+      reach: function (r) { return num(r.n) + ' of ' + num(D.reach_cohort.n) + ' artists'; },
+      by_strength: function (r) { return 'of ' + num(r.n) + ' artists who made ' + r.label + ' in a year'; },
+      most_years: function (r) { return 'made a list in ' + r.years + ' of ' + r.of + ' years'; }
+    };
+
+    var fills = [];
+    Array.prototype.forEach.call(root.querySelectorAll('.yel-meters'), function (ul) {
+      var key = ul.getAttribute('data-chart');
+      D[key].forEach(function (r) {
+        var li = el('li'), name = el('span', 'yel-name');
+        var value = key === 'most_years' ? r.years + ' years' : pc(r.pct);
+        if (key === 'consensus') { name.appendChild(el('b', '', r.label)); name.appendChild(el('small', '', r.name)); }
+        else name.textContent = r.label;
+        var track = el('span', 'yel-track'), fill = el('span', 'yel-fill');
+        fill.setAttribute('data-w', Math.min(100, r.pct));
+        track.appendChild(fill);
+        li.appendChild(name); li.appendChild(track); li.appendChild(el('span', 'yel-val', value));
+        li.tabIndex = 0;
+        li.setAttribute('aria-label', r.label + ': ' + value + ', ' + detail[key](r));
+        li.addEventListener('pointermove', function (e) { showTip(value, detail[key](r), e.clientX, e.clientY); });
+        li.addEventListener('pointerleave', hideTip);
+        li.addEventListener('focus', function () { var b = li.getBoundingClientRect(); showTip(value, detail[key](r), b.left + 40, b.bottom - 14); });
+        li.addEventListener('blur', hideTip);
+        ul.appendChild(li);
+        fills.push(fill);
+      });
+    });
+
+    // Bars grow in when their card scrolls into view.
+    function grow(f) { f.style.width = f.getAttribute('data-w') + '%'; }
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { grow(e.target); io.unobserve(e.target); } });
+      }, { threshold: .2 });
+      fills.forEach(function (f) { io.observe(f); });
+    } else fills.forEach(grow);
+
+    // Curve: share of artists back on a list within k years.
+    // Drawn at the card's real width so the text stays a readable size on a phone.
+    var box = root.querySelector('.yel-curve'), pts = D.return_within, drawnAt = 0;
+    function drawCurve() {
+    var W = Math.max(280, Math.round(box.clientWidth) || 640);
+    if (W === drawnAt) return;
+    drawnAt = W;
+    var H = 270, ml = 38, mr = 44, mt = 16, mb = 40, pw = W - ml - mr, ph = H - mt - mb;
+    var yMax = Math.ceil(Math.max.apply(null, pts.map(function (p) { return p.pct; })) / 20) * 20;
+    function X(k) { return ml + (k - 1) / (pts.length - 1) * pw; }
+    function Y(v) { return mt + ph - v / yMax * ph; }
+    var s = '';
+    for (var t = 0; t <= yMax; t += 20) {
+      s += '<line class="' + (t ? 'grid' : 'axis') + '" x1="' + ml + '" x2="' + (W - mr) + '" y1="' + Y(t) + '" y2="' + Y(t) + '"/>'
+        + '<text x="' + (ml - 8) + '" y="' + (Y(t) + 4) + '" text-anchor="end">' + t + '%</text>';
+    }
+    pts.forEach(function (p) { s += '<text x="' + X(p.k) + '" y="' + (H - mb + 18) + '" text-anchor="middle">' + p.k + '</text>'; });
+    s += '<text x="' + (ml + pw / 2) + '" y="' + (H - 4) + '" text-anchor="middle">Years after making a list</text>';
+    var path = pts.map(function (p, i) { return (i ? 'L' : 'M') + X(p.k) + ',' + Y(p.pct); }).join('');
+    s += '<path class="area" d="' + path + 'L' + X(pts.length) + ',' + Y(0) + 'L' + X(1) + ',' + Y(0) + 'Z"/>'
+      + '<path class="ln" d="' + path + '"/>'
+      + '<line class="cross" x1="0" x2="0" y1="' + mt + '" y2="' + Y(0) + '" visibility="hidden"/>';
+    pts.forEach(function (p) { s += '<circle class="dot" cx="' + X(p.k) + '" cy="' + Y(p.pct) + '" r="4"/>'; });
+    // Direct labels on the first, middle and last points only.
+    [0, 4, pts.length - 1].forEach(function (i) {
+      var p = pts[i], last = i === pts.length - 1;
+      s += '<text class="lbl" x="' + (X(p.k) + (last || !i ? 10 : 0)) + '" y="' + (Y(p.pct) + (last ? 4 : i ? -12 : 16)) + '" text-anchor="' + (i && !last ? 'middle' : 'start') + '">' + pc(p.pct) + '</text>';
+    });
+    box.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Share of listed artists back on a list within 1 to 10 years, rising from '
+      + pc(pts[0].pct) + ' to ' + pc(pts[pts.length - 1].pct) + '">' + s + '</svg>';
+    var svg = box.querySelector('svg'), cross = svg.querySelector('.cross');
+    svg.addEventListener('pointermove', function (e) {
+      var b = svg.getBoundingClientRect(), x = (e.clientX - b.left) / b.width * W;
+      var i = Math.max(0, Math.min(pts.length - 1, Math.round((x - ml) / pw * (pts.length - 1)))), p = pts[i];
+      cross.setAttribute('x1', X(p.k)); cross.setAttribute('x2', X(p.k)); cross.setAttribute('visibility', 'visible');
+      showTip(pc(p.pct), 'back within ' + p.k + (p.k === 1 ? ' year' : ' years') + ', from ' + num(p.n) + ' artist appearances', e.clientX, e.clientY);
+    });
+    svg.addEventListener('pointerleave', function () { cross.setAttribute('visibility', 'hidden'); hideTip(); });
+    }
+    drawCurve();
+    window.addEventListener('resize', drawCurve);
+
+    var table = root.querySelector('.yel-table table');
+    var head = el('tr'); ['Years waited', 'Back on a list', 'Artist appearances'].forEach(function (h) { head.appendChild(el('th', '', h)); });
+    table.appendChild(head);
+    pts.forEach(function (p) {
+      var tr = el('tr'); [p.k, p.pct.toFixed(1) + '%', num(p.n)].forEach(function (c) { tr.appendChild(el('td', '', c)); });
+      table.appendChild(tr);
+    });
+  })();
+</script>
