@@ -7,6 +7,13 @@
 # genres: artist-level genre tags from Spotify (MusicBrainz where Spotify has none), most relevant first, max 5. Optional.
 
 # >>> LAST ADDED (move this marker as you add albums) <<<
+- artist: "Armand Hammer"
+  title: "Snakes & Ladders"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2025 - Nov 2026"
+  rating: 1
+  genres: ["experimental hip hop", "alternative hip hop", "jazz rap", "boom bap", "east coast hip hop"]
+
 - artist: "The Femcels"
   title: "I Have To Get Hotter"
   period: "Dec 2026 - Nov 2027"
