@@ -7,6 +7,13 @@
 # genres: artist-level genre tags from Spotify (MusicBrainz where Spotify has none), most relevant first, max 5. Optional.
 
 # >>> LAST ADDED (move this marker as you add albums) <<<
+- artist: "Twisted Teens"
+  title: "Blame The Clown"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2025 - Nov 2026"
+  rating: 1
+  genres: ["garage rock"]
+
 - artist: "Armand Hammer"
   title: "Snakes & Ladders"
   period: "Dec 2026 - Nov 2027"

@@ -14,17 +14,24 @@ permalink: /albums/year-end-lists/
   </p>
 
   <div class="yel-tiles">
-    <div class="yel-tile"><div class="yel-num" data-f="album_on_another"></div><div class="yel-cap">of listed albums are on more than one list that year</div></div>
-    <div class="yel-tile"><div class="yel-num" data-f="slot_on_another"></div><div class="yel-cap">of list spots go to an album another list picked too</div></div>
-    <div class="yel-tile"><div class="yel-num" data-f="return_10"></div><div class="yel-cap">of listed artists are back on a list within ten years</div></div>
+    <div class="yel-tile"><div class="yel-num" data-f="album_on_another"></div><div class="yel-cap">of listed albums are on more than one list that year</div><div class="yel-ex" data-ex="albums" aria-live="polite"></div></div>
+    <div class="yel-tile"><div class="yel-num" data-f="slot_on_another"></div><div class="yel-cap">of list spots go to an album another list picked too</div><div class="yel-ex" data-ex="spots" aria-live="polite"></div></div>
+    <div class="yel-tile"><div class="yel-num" data-f="return_10"></div><div class="yel-cap">of listed artists are back on a list within ten years</div><div class="yel-ex" data-ex="artists" aria-live="polite"></div></div>
   </div>
+  <p class="yel-shuffle"><button type="button"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>Shuffle examples</button></p>
 
   <h2 class="yel-section"><span>Part one</span>The same year</h2>
 
   <section class="yel-card">
     <h3>If one publication ranks an album, is it on another list too?</h3>
-    <p class="yel-sub">Share of ranked picks that also appear on at least one other list that year, by where the pick was ranked.</p>
+    <p class="yel-sub">Counting every pick: the share of picks at each rank whose album is also on at least one other list that year. An album ten lists ranked #1 counts ten times.</p>
     <ul class="yel-meters" data-chart="by_rank"></ul>
+  </section>
+
+  <section class="yel-card">
+    <h3>And counting each album once?</h3>
+    <p class="yel-sub">Each album counted once, by the best rank any list gave it: the share that are on at least one other list that year.</p>
+    <ul class="yel-meters" data-chart="by_best_rank"></ul>
   </section>
 
   <section class="yel-card">
@@ -37,6 +44,12 @@ permalink: /albums/year-end-lists/
     <h3>The album critics agreed on most, each year</h3>
     <p class="yel-sub">The album on the most lists, and the share of that year's lists that named it.</p>
     <ul class="yel-meters yel-stacked" data-chart="consensus"></ul>
+  </section>
+
+  <section class="yel-card">
+    <h3>The albums ranked highest, most consistently</h3>
+    <p class="yel-sub">Being on many lists isn't the same as being near the top of them. Here each ranked list gives an album 100 points for #1, down to 1 point for #100, and the score is the share of the points it could have had if every ranked list that year had put it first. The top 15 since <span data-f="first_year"></span>.</p>
+    <ul class="yel-meters yel-stacked" data-chart="top_ranked"></ul>
   </section>
 
   <h2 class="yel-section"><span>Part two</span>Later years</h2>
@@ -138,13 +151,89 @@ permalink: /albums/year-end-lists/
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: .75rem;
-    margin-bottom: 2.5rem;
+    margin-bottom: .75rem;
   }
 
   .yel-tile {
+    display: flex;
+    flex-direction: column;
     background: var(--wash);
     border-radius: 14px;
     padding: 1.1rem 1.1rem 1rem;
+  }
+
+  /* One real case behind each headline figure, drawn at random. */
+  .yel-ex {
+    margin-top: auto;
+    padding-top: .8rem;
+    font-size: .88rem;
+    line-height: 1.4;
+    color: var(--ink-2);
+    overflow-wrap: anywhere;
+  }
+
+  .yel-ex::before {
+    content: "";
+    display: block;
+    border-top: 1px solid var(--line);
+    margin-bottom: .7rem;
+  }
+
+  .yel-ex b {
+    font-weight: 600;
+    color: var(--ink);
+  }
+
+  /* Whether the example counts toward the figure above it. */
+  .yel-mark {
+    display: table;
+    margin-bottom: .4rem;
+    padding: .1rem .55rem;
+    border-radius: 999px;
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: #fff;
+    background: var(--fill);
+  }
+
+  .yel-mark.miss {
+    color: var(--ink-2);
+    background: none;
+    box-shadow: inset 0 0 0 1px var(--axis);
+  }
+
+  .yel-ex.swap {
+    animation: yel-swap .35s ease;
+  }
+
+  @keyframes yel-swap {
+    from { opacity: 0; transform: translateY(4px); }
+  }
+
+  .yel-shuffle {
+    margin: 0 0 2.5rem;
+  }
+
+  .yel-shuffle button {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    font: inherit;
+    font-size: .88rem;
+    font-weight: 600;
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--axis);
+    border-radius: 999px;
+    padding: .4rem .95rem;
+    cursor: pointer;
+  }
+
+  .yel-shuffle button:hover {
+    background: var(--wash);
+    border-color: var(--fill);
   }
 
   .yel-num {
@@ -414,6 +503,10 @@ permalink: /albums/year-end-lists/
     .yel-fill {
       transition: none;
     }
+
+    .yel-ex.swap {
+      animation: none;
+    }
   }
 </style>
 
@@ -447,6 +540,40 @@ permalink: /albums/year-end-lists/
     };
     Array.prototype.forEach.call(root.querySelectorAll('[data-f]'), function (e) { e.textContent = facts[e.getAttribute('data-f')]; });
 
+    // Examples under the headline figures: one random real case each, reshuffled on demand.
+    function lists(n) { return n + (n === 1 ? ' list' : ' lists'); }
+    var describe = {
+      albums: function (e) { return ' made ' + lists(e.n) + ' in ' + e.y + ' with ' + e.t + '.'; },
+      spots: function (e) {
+        return ' made the ' + e.y + ' list from ' + e.p.replace(/^(.*): (.*)$/, '$1 ($2)') + (e.r ? ' at #' + e.r : '')
+          + (e.n ? ', plus ' + e.n + (e.n === 1 ? ' other.' : ' others.') : ', and no others.');
+      },
+      artists: function (e) {
+        return ' made ' + lists(e.n) + ' in ' + e.y + (e.by ? ', then ' + e.bn + ' in ' + e.by + '.' : ', and none in the ten years after.');
+      }
+    };
+    var isHit = {
+      albums: function (e) { return e.n > 1; },
+      spots: function (e) { return e.n > 0; },
+      artists: function (e) { return !!e.by; }
+    };
+    var shown = {};
+    function shuffle() {
+      Array.prototype.forEach.call(root.querySelectorAll('.yel-ex'), function (box) {
+        var key = box.getAttribute('data-ex'), pool = D.examples[key], i;
+        do { i = Math.floor(Math.random() * pool.length); } while (pool.length > 1 && i === shown[key]);
+        shown[key] = i;
+        var hit = isHit[key](pool[i]);
+        box.textContent = '';
+        box.appendChild(el('span', 'yel-mark' + (hit ? '' : ' miss'), hit ? 'Hit' : 'Miss'));
+        box.appendChild(el('b', '', pool[i].a));
+        box.appendChild(document.createTextNode(describe[key](pool[i])));
+        box.classList.remove('swap'); void box.offsetWidth; box.classList.add('swap');
+      });
+    }
+    shuffle();
+    root.querySelector('.yel-shuffle button').addEventListener('click', shuffle);
+
     // One tooltip for every chart; the same text is each row's accessible label.
     var tip = root.querySelector('.yel-tip');
     function showTip(head, body, x, y) {
@@ -462,8 +589,10 @@ permalink: /albums/year-end-lists/
 
     var detail = {
       by_rank: function (r) { return 'of ' + num(r.n) + ' picks ranked ' + r.label + ' are on another list'; },
+      by_best_rank: function (r) { return 'of ' + num(r.n) + ' albums whose best rank was ' + r.label + ' are on another list'; },
       list_counts: function (r) { return num(r.n) + ' albums'; },
       consensus: function (r) { return r.name + ': on ' + r.lists + ' of ' + r.of + ' lists'; },
+      top_ranked: function (r) { return 'on ' + r.lists + ' of ' + r.of + ' ranked lists in ' + r.label + ', average rank #' + r.avg; },
       next_time: function (r) { return 'of ' + num(r.n) + ' artists who got that far'; },
       reach: function (r) { return num(r.n) + ' of ' + num(D.reach_cohort.n) + ' artists'; },
       by_strength: function (r) { return 'of ' + num(r.n) + ' artists who made ' + r.label + ' in a year'; },
@@ -476,7 +605,7 @@ permalink: /albums/year-end-lists/
       D[key].forEach(function (r) {
         var li = el('li'), name = el('span', 'yel-name');
         var value = key === 'most_years' ? r.years + ' years' : pc(r.pct);
-        if (key === 'consensus') { name.appendChild(el('b', '', r.label)); name.appendChild(el('small', '', r.name)); }
+        if (r.name) { name.appendChild(el('b', '', r.label)); name.appendChild(el('small', '', r.name)); }
         else name.textContent = r.label;
         var track = el('span', 'yel-track'), fill = el('span', 'yel-fill');
         fill.setAttribute('data-w', Math.min(100, r.pct));
