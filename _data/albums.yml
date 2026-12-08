@@ -7,6 +7,62 @@
 # genres: artist-level genre tags from Spotify (MusicBrainz where Spotify has none), most relevant first, max 5. Optional.
 
 # >>> LAST ADDED (move this marker as you add albums) <<<
+- artist: "Zel"
+  title: "Still Right Here"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2025 - Nov 2026"
+  rating: 1
+  genres: ["hip hop"]
+
+- artist: "300SkullsAndCounting, Jenny Sparks"
+  title: "THIS IS SPA TOWN!"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2025 - Nov 2026"
+  rating: 1
+  genres: ["electronic"]
+
+- artist: "Mandy, Indiana"
+  title: "URGH"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2025 - Nov 2026"
+  rating: 1
+  genres: ["industrial", "post-punk", "electronic"]
+
+- artist: "Morphine"
+  title: "Cocoon"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2026 - Nov 2027"
+  rating: 1
+  genres: ["alternative rock", "jazz rock"]
+
+- artist: "Cleo Reed"
+  title: "Is This How Empires Die?"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2026 - Nov 2027"
+  rating: 1
+  genres: ["folk rap", "r&b"]
+
+- artist: "Shane Butler"
+  title: "Heavy Debt"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2026 - Nov 2027"
+  rating: 1
+  genres: ["alternative"]
+
+- artist: "xaviersobased"
+  title: "Xavier"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2025 - Nov 2026"
+  rating: 1
+  genres: ["underground hip hop", "jerk", "cloud rap", "trap"]
+
+- artist: "SOAK"
+  title: "decembers"
+  period: "Dec 2026 - Nov 2027"
+  released: "Dec 2026 - Nov 2027"
+  rating: 1
+  genres: ["indie folk", "indie pop"]
+
 - artist: "Twisted Teens"
   title: "Blame The Clown"
   period: "Dec 2026 - Nov 2027"
