@@ -1,0 +1,5608 @@
+{
+ "generated": "2026-12-08",
+ "first_year": 2011,
+ "last_year": 2025,
+ "partial_year": 2026,
+ "n_lists": 1379,
+ "n_entries": 49220,
+ "n_albums": 15371,
+ "album_on_another": 39.0,
+ "slot_on_another": 81.0,
+ "list_counts": [
+  {
+   "label": "1 list only",
+   "pct": 61.0,
+   "n": 9372
+  },
+  {
+   "label": "2 lists",
+   "pct": 14.2,
+   "n": 2188
+  },
+  {
+   "label": "3 to 5",
+   "pct": 12.9,
+   "n": 1985
+  },
+  {
+   "label": "6 to 10",
+   "pct": 5.6,
+   "n": 858
+  },
+  {
+   "label": "11 to 20",
+   "pct": 3.7,
+   "n": 570
+  },
+  {
+   "label": "21 or more",
+   "pct": 2.6,
+   "n": 398
+  }
+ ],
+ "by_rank": [
+  {
+   "label": "#1",
+   "pct": 96.5,
+   "n": 1136
+  },
+  {
+   "label": "#2 to 5",
+   "pct": 93.2,
+   "n": 4469
+  },
+  {
+   "label": "#6 to 10",
+   "pct": 88.4,
+   "n": 5520
+  },
+  {
+   "label": "#11 to 25",
+   "pct": 85.1,
+   "n": 12066
+  },
+  {
+   "label": "#26 to 50",
+   "pct": 79.0,
+   "n": 13999
+  },
+  {
+   "label": "#51 to 100",
+   "pct": 67.4,
+   "n": 5411
+  }
+ ],
+ "by_best_rank": [
+  {
+   "label": "#1",
+   "pct": 93.2,
+   "n": 590
+  },
+  {
+   "label": "#2 to 5",
+   "pct": 80.4,
+   "n": 1556
+  },
+  {
+   "label": "#6 to 10",
+   "pct": 63.3,
+   "n": 1744
+  },
+  {
+   "label": "#11 to 25",
+   "pct": 48.9,
+   "n": 3504
+  },
+  {
+   "label": "#26 to 50",
+   "pct": 27.2,
+   "n": 4043
+  },
+  {
+   "label": "#51 to 100",
+   "pct": 10.9,
+   "n": 1981
+  }
+ ],
+ "consensus": [
+  {
+   "label": "2026 so far",
+   "name": "Tinashe – Popstar",
+   "pct": 58.7,
+   "lists": 27,
+   "of": 46
+  },
+  {
+   "label": "2025",
+   "name": "Rosalía – Lux",
+   "pct": 59.4,
+   "lists": 82,
+   "of": 138
+  },
+  {
+   "label": "2024",
+   "name": "Charli XCX – Brat",
+   "pct": 71.0,
+   "lists": 98,
+   "of": 138
+  },
+  {
+   "label": "2023",
+   "name": "Boygenius – The Record",
+   "pct": 55.7,
+   "lists": 68,
+   "of": 122
+  },
+  {
+   "label": "2022",
+   "name": "Beyoncé – Renaissance",
+   "pct": 60.3,
+   "lists": 73,
+   "of": 121
+  },
+  {
+   "label": "2021",
+   "name": "Tyler, The Creator – Call Me If You Get Lost",
+   "pct": 51.8,
+   "lists": 57,
+   "of": 110
+  },
+  {
+   "label": "2020",
+   "name": "Fiona Apple – Fetch the Bolt Cutters",
+   "pct": 71.4,
+   "lists": 75,
+   "of": 105
+  },
+  {
+   "label": "2019",
+   "name": "Lana Del Rey – Norman Fucking Rockwell!",
+   "pct": 64.8,
+   "lists": 57,
+   "of": 88
+  },
+  {
+   "label": "2018",
+   "name": "Janelle Monáe – Dirty Computer",
+   "pct": 54.6,
+   "lists": 53,
+   "of": 97
+  },
+  {
+   "label": "2017",
+   "name": "Kendrick Lamar – Damn",
+   "pct": 78.5,
+   "lists": 73,
+   "of": 93
+  },
+  {
+   "label": "2016",
+   "name": "David Bowie – Blackstar",
+   "pct": 82.1,
+   "lists": 46,
+   "of": 56
+  },
+  {
+   "label": "2015",
+   "name": "Kendrick Lamar – To Pimp A Butterfly",
+   "pct": 89.3,
+   "lists": 50,
+   "of": 56
+  },
+  {
+   "label": "2014",
+   "name": "FKA twigs – LP1",
+   "pct": 70.5,
+   "lists": 31,
+   "of": 44
+  },
+  {
+   "label": "2013",
+   "name": "Kanye West – Yeezus",
+   "pct": 70.3,
+   "lists": 26,
+   "of": 37
+  },
+  {
+   "label": "2012",
+   "name": "Frank Ocean – Channel Orange",
+   "pct": 78.5,
+   "lists": 51,
+   "of": 65
+  },
+  {
+   "label": "2011",
+   "name": "PJ Harvey – Let England Shake",
+   "pct": 54.1,
+   "lists": 59,
+   "of": 109
+  }
+ ],
+ "top_ranked": [
+  {
+   "label": "2015",
+   "name": "Kendrick Lamar – To Pimp A Butterfly",
+   "pct": 90.4,
+   "lists": 43,
+   "of": 46,
+   "avg": 4.3
+  },
+  {
+   "label": "2016",
+   "name": "David Bowie – Blackstar",
+   "pct": 86.0,
+   "lists": 40,
+   "of": 44,
+   "avg": 6.4
+  },
+  {
+   "label": "2017",
+   "name": "Kendrick Lamar – Damn",
+   "pct": 80.7,
+   "lists": 65,
+   "of": 76,
+   "avg": 6.6
+  },
+  {
+   "label": "2016",
+   "name": "Frank Ocean – Blond",
+   "pct": 76.6,
+   "lists": 37,
+   "of": 44,
+   "avg": 9.9
+  },
+  {
+   "label": "2012",
+   "name": "Frank Ocean – Channel Orange",
+   "pct": 75.1,
+   "lists": 45,
+   "of": 57,
+   "avg": 5.9
+  },
+  {
+   "label": "2016",
+   "name": "Radiohead – A Moon Shaped Pool",
+   "pct": 73.3,
+   "lists": 36,
+   "of": 44,
+   "avg": 11.4
+  },
+  {
+   "label": "2024",
+   "name": "Charli XCX – Brat",
+   "pct": 73.3,
+   "lists": 82,
+   "of": 106,
+   "avg": 6.2
+  },
+  {
+   "label": "2013",
+   "name": "Kanye West – Yeezus",
+   "pct": 72.3,
+   "lists": 24,
+   "of": 31,
+   "avg": 7.6
+  },
+  {
+   "label": "2020",
+   "name": "Fiona Apple – Fetch the Bolt Cutters",
+   "pct": 71.8,
+   "lists": 66,
+   "of": 87,
+   "avg": 6.3
+  },
+  {
+   "label": "2016",
+   "name": "Beyoncé – Lemonade",
+   "pct": 70.5,
+   "lists": 34,
+   "of": 44,
+   "avg": 9.7
+  },
+  {
+   "label": "2015",
+   "name": "Courtney Barnett – Sometimes I Sit and Think, and Sometimes I Just Sit",
+   "pct": 70.4,
+   "lists": 37,
+   "of": 46,
+   "avg": 13.5
+  },
+  {
+   "label": "2016",
+   "name": "Angel Olsen – My Woman",
+   "pct": 70.3,
+   "lists": 36,
+   "of": 44,
+   "avg": 15.1
+  },
+  {
+   "label": "2014",
+   "name": "FKA twigs – LP1",
+   "pct": 67.0,
+   "lists": 26,
+   "of": 35,
+   "avg": 10.8
+  },
+  {
+   "label": "2015",
+   "name": "Sufjan Stevens – Carrie & Lowell",
+   "pct": 65.2,
+   "lists": 33,
+   "of": 46,
+   "avg": 10.2
+  },
+  {
+   "label": "2019",
+   "name": "Lana Del Rey – Norman Fucking Rockwell!",
+   "pct": 64.6,
+   "lists": 52,
+   "of": 74,
+   "avg": 9.1
+  }
+ ],
+ "n_artists": 9307,
+ "return_within": [
+  {
+   "k": 1,
+   "pct": 7.5,
+   "n": 13326
+  },
+  {
+   "k": 2,
+   "pct": 20.4,
+   "n": 11949
+  },
+  {
+   "k": 3,
+   "pct": 31.9,
+   "n": 10671
+  },
+  {
+   "k": 4,
+   "pct": 38.8,
+   "n": 9421
+  },
+  {
+   "k": 5,
+   "pct": 43.1,
+   "n": 8420
+  },
+  {
+   "k": 6,
+   "pct": 46.0,
+   "n": 7351
+  },
+  {
+   "k": 7,
+   "pct": 46.9,
+   "n": 6541
+  },
+  {
+   "k": 8,
+   "pct": 48.5,
+   "n": 5529
+  },
+  {
+   "k": 9,
+   "pct": 49.3,
+   "n": 4506
+  },
+  {
+   "k": 10,
+   "pct": 49.9,
+   "n": 3794
+  }
+ ],
+ "next_time": [
+  {
+   "label": "2nd time",
+   "pct": 34.4,
+   "n": 5812
+  },
+  {
+   "label": "3rd time",
+   "pct": 56.3,
+   "n": 1649
+  },
+  {
+   "label": "4th time",
+   "pct": 69.7,
+   "n": 617
+  },
+  {
+   "label": "5th time",
+   "pct": 78.7,
+   "n": 225
+  },
+  {
+   "label": "6th time",
+   "pct": 78.9,
+   "n": 76
+  }
+ ],
+ "reach_cohort": {
+  "through": 2015,
+  "n": 3078
+ },
+ "reach": [
+  {
+   "label": "2 or more years",
+   "pct": 46.7,
+   "n": 1438
+  },
+  {
+   "label": "3 or more years",
+   "pct": 26.2,
+   "n": 806
+  },
+  {
+   "label": "4 or more years",
+   "pct": 15.2,
+   "n": 469
+  },
+  {
+   "label": "5 or more years",
+   "pct": 7.6,
+   "n": 235
+  },
+  {
+   "label": "6 or more years",
+   "pct": 3.8,
+   "n": 118
+  },
+  {
+   "label": "7 or more years",
+   "pct": 1.6,
+   "n": 48
+  }
+ ],
+ "by_strength": [
+  {
+   "label": "1 list",
+   "pct": 29.9,
+   "n": 5042
+  },
+  {
+   "label": "2 to 4 lists",
+   "pct": 55.2,
+   "n": 2084
+  },
+  {
+   "label": "5 to 9 lists",
+   "pct": 69.1,
+   "n": 656
+  },
+  {
+   "label": "10 to 19 lists",
+   "pct": 81.4,
+   "n": 393
+  },
+  {
+   "label": "20 or more lists",
+   "pct": 80.4,
+   "n": 245
+  }
+ ],
+ "most_years": [
+  {
+   "label": "Guided by Voices",
+   "years": 14,
+   "of": 15,
+   "pct": 93.3
+  },
+  {
+   "label": "Thee Oh Sees",
+   "years": 13,
+   "of": 15,
+   "pct": 86.7
+  },
+  {
+   "label": "Ty Segall",
+   "years": 11,
+   "of": 15,
+   "pct": 73.3
+  },
+  {
+   "label": "Drake",
+   "years": 10,
+   "of": 15,
+   "pct": 66.7
+  },
+  {
+   "label": "Taylor Swift",
+   "years": 10,
+   "of": 15,
+   "pct": 66.7
+  },
+  {
+   "label": "The Mountain Goats",
+   "years": 10,
+   "of": 15,
+   "pct": 66.7
+  },
+  {
+   "label": "Charli XCX",
+   "years": 9,
+   "of": 15,
+   "pct": 60.0
+  },
+  {
+   "label": "Future",
+   "years": 9,
+   "of": 15,
+   "pct": 60.0
+  },
+  {
+   "label": "Jason Isbell and The 400 Unit",
+   "years": 9,
+   "of": 15,
+   "pct": 60.0
+  },
+  {
+   "label": "King Gizzard & The Lizard Wizard",
+   "years": 9,
+   "of": 15,
+   "pct": 60.0
+  },
+  {
+   "label": "The Weeknd",
+   "years": 9,
+   "of": 15,
+   "pct": 60.0
+  },
+  {
+   "label": "Tyler, The Creator",
+   "years": 9,
+   "of": 15,
+   "pct": 60.0
+  }
+ ],
+ "examples": {
+  "albums": [
+   {
+    "a": "Matana Roberts",
+    "t": "Coin Coin Chapter Two: Mississippi Moonchile",
+    "y": 2013,
+    "n": 5
+   },
+   {
+    "a": "Chief Keef",
+    "t": "Thot Breaker",
+    "y": 2017,
+    "n": 2
+   },
+   {
+    "a": "The Epiphoni Consort and Tim Reader",
+    "t": "When Love Speaks: Choral Music by Owain Park",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Albert Bouchard",
+    "t": "Re Imaginos",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Aeviterne",
+    "t": "The Ailing Facade",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Andy Bell",
+    "t": "Pinball Wanderer",
+    "y": 2025,
+    "n": 2
+   },
+   {
+    "a": "Neurosis",
+    "t": "Honor Found In Decay",
+    "y": 2012,
+    "n": 1
+   },
+   {
+    "a": "Mae Martin",
+    "t": "I'm a TV",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Africa Express & Andre de Ridder",
+    "t": "Africa Express Presents… Terry Riley’s In C Mali",
+    "y": 2015,
+    "n": 2
+   },
+   {
+    "a": "Gigi Perez",
+    "t": "At the Beach, in Every Life",
+    "y": 2025,
+    "n": 2
+   },
+   {
+    "a": "Bartees Strange",
+    "t": "Farm to Table",
+    "y": 2022,
+    "n": 15
+   },
+   {
+    "a": "Delicate Steve",
+    "t": "After Hours",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Olivier Latry",
+    "t": "Liszt: Inspirations",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Vampire Weekend",
+    "t": "Father of the Bride",
+    "y": 2019,
+    "n": 35
+   },
+   {
+    "a": "Polo Perks / FearDorian / AyooLii",
+    "t": "A Dog's Chance",
+    "y": 2024,
+    "n": 2
+   },
+   {
+    "a": "Lambchop",
+    "t": "Showtunes",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Waterparks",
+    "t": "Greatest Hits",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Agriculture",
+    "t": "The Spiritual Sound",
+    "y": 2025,
+    "n": 17
+   },
+   {
+    "a": "Chris Stapleton",
+    "t": "Higher",
+    "y": 2023,
+    "n": 3
+   },
+   {
+    "a": "Cruza",
+    "t": "Cruzafied",
+    "y": 2024,
+    "n": 1
+   },
+   {
+    "a": "Hamish Hawk",
+    "t": "A Firmer Hand",
+    "y": 2024,
+    "n": 6
+   },
+   {
+    "a": "Aminé",
+    "t": "Limbo",
+    "y": 2020,
+    "n": 4
+   },
+   {
+    "a": "Lucie Antunes",
+    "t": "Carnaval",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Kali Malone",
+    "t": "All Life Long",
+    "y": 2024,
+    "n": 5
+   },
+   {
+    "a": "Microcorps",
+    "t": "XMIT",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Palehound",
+    "t": "Black Friday",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "Beyoncé",
+    "t": "Lemonade",
+    "y": 2016,
+    "n": 41
+   },
+   {
+    "a": "Colin Stetson",
+    "t": "New History Warfare Vol. 2: Judges",
+    "y": 2011,
+    "n": 13
+   },
+   {
+    "a": "Honestly Same",
+    "t": "Audio Adults",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Heat Wave",
+    "t": "Fukd In Tha Game",
+    "y": 2012,
+    "n": 1
+   },
+   {
+    "a": "Laetitia Sadier",
+    "t": "Silencio",
+    "y": 2012,
+    "n": 1
+   },
+   {
+    "a": "Kelly Lee Owens",
+    "t": "Kelly Lee Owens",
+    "y": 2017,
+    "n": 14
+   },
+   {
+    "a": "Yuuko Shiokawa & András Schiff",
+    "t": "Brahms – Schumann",
+    "y": 2024,
+    "n": 1
+   },
+   {
+    "a": "Islands",
+    "t": "A Sleep & A Forgetting",
+    "y": 2012,
+    "n": 1
+   },
+   {
+    "a": "BEA1991",
+    "t": "Brand New Adult",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "Demi Lovato",
+    "t": "Unbroken",
+    "y": 2011,
+    "n": 1
+   },
+   {
+    "a": "Elori Saxl",
+    "t": "Earth Focus (Original Score)",
+    "y": 2024,
+    "n": 1
+   },
+   {
+    "a": "Alison Goldfrapp",
+    "t": "Flux",
+    "y": 2025,
+    "n": 2
+   },
+   {
+    "a": "Billy Nomates",
+    "t": "Cacti",
+    "y": 2023,
+    "n": 3
+   },
+   {
+    "a": "Drake",
+    "t": "Dark Lane Demo Tapes",
+    "y": 2020,
+    "n": 2
+   },
+   {
+    "a": "Lyrics Born",
+    "t": "Vision Board",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Caterina Barbieri",
+    "t": "Patterns of Consciousness",
+    "y": 2017,
+    "n": 2
+   },
+   {
+    "a": "Action Bronson",
+    "t": "Mr. Wonderful",
+    "y": 2015,
+    "n": 1
+   },
+   {
+    "a": "Deena Abdelwahed",
+    "t": "Khonnar",
+    "y": 2018,
+    "n": 2
+   },
+   {
+    "a": "Preoccupations",
+    "t": "Preoccupations",
+    "y": 2016,
+    "n": 7
+   },
+   {
+    "a": "Sløtface",
+    "t": "Try Not to Freak Out",
+    "y": 2017,
+    "n": 1
+   },
+   {
+    "a": "Sven Wunder",
+    "t": "Daybreak",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Diali Cissokho & Kaira Ba",
+    "t": "Routes",
+    "y": 2018,
+    "n": 1
+   },
+   {
+    "a": "Madison Cunningham and Andrew Bird",
+    "t": "Cunningham Bird",
+    "y": 2024,
+    "n": 2
+   },
+   {
+    "a": "Hayley Kiyoko",
+    "t": "Expectations",
+    "y": 2018,
+    "n": 2
+   },
+   {
+    "a": "Hey Colossus",
+    "t": "In Blood",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Sumac",
+    "t": "May You Be Held",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Yumi Zouma",
+    "t": "Present Tense",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Lana Del Rey",
+    "t": "Paradise",
+    "y": 2012,
+    "n": 1
+   },
+   {
+    "a": "Kenny Barron",
+    "t": "The Source",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Incendiary",
+    "t": "Thousand Mile Stare",
+    "y": 2017,
+    "n": 1
+   },
+   {
+    "a": "Sweet Billy Pilgrim",
+    "t": "Crown And Treaty",
+    "y": 2012,
+    "n": 2
+   },
+   {
+    "a": "Viktoria Mullova and Alasdair Beatson",
+    "t": "Beethoven: Sonatas 4, 5 & 7",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "John Grant",
+    "t": "Boy from Michigan",
+    "y": 2021,
+    "n": 4
+   },
+   {
+    "a": "Body Count",
+    "t": "Bloodlust",
+    "y": 2017,
+    "n": 1
+   },
+   {
+    "a": "Miguel",
+    "t": "War & Leisure",
+    "y": 2017,
+    "n": 7
+   },
+   {
+    "a": "Hamza",
+    "t": "Paradise",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "Tropic of Cancer",
+    "t": "Restless Idylls",
+    "y": 2013,
+    "n": 1
+   },
+   {
+    "a": "Kathleen Edwards",
+    "t": "Billionaire",
+    "y": 2025,
+    "n": 3
+   },
+   {
+    "a": "Julieta Eugenio",
+    "t": "Jump",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Tinashe",
+    "t": "BB/Ang3l",
+    "y": 2023,
+    "n": 2
+   },
+   {
+    "a": "Aleighcia Scott",
+    "t": "Windrush Baby",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Young Thug",
+    "t": "Punk",
+    "y": 2021,
+    "n": 4
+   },
+   {
+    "a": "Glassjaw",
+    "t": "Material Control",
+    "y": 2017,
+    "n": 1
+   },
+   {
+    "a": "Geoffrey O'Connor",
+    "t": "Vanity is Forever",
+    "y": 2011,
+    "n": 1
+   },
+   {
+    "a": "ShrapKnel & Ohbliv",
+    "t": "Armature",
+    "y": 2025,
+    "n": 2
+   },
+   {
+    "a": "Texas 3000",
+    "t": "Tx3k",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Topdown Dialectic",
+    "t": "Topdown Dialectic",
+    "y": 2018,
+    "n": 1
+   },
+   {
+    "a": "Judas Priest",
+    "t": "Firepower",
+    "y": 2018,
+    "n": 3
+   },
+   {
+    "a": "Haunt",
+    "t": "If Icarus Could Fly",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "Rhiannon Giddens with Francesco Turrisi",
+    "t": "there is no Other",
+    "y": 2019,
+    "n": 5
+   },
+   {
+    "a": "The Irrepressibles",
+    "t": "Nude",
+    "y": 2012,
+    "n": 1
+   },
+   {
+    "a": "Emma Ruth Rundle",
+    "t": "On Dark Horses",
+    "y": 2018,
+    "n": 2
+   },
+   {
+    "a": "G Herbo",
+    "t": "25",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Clark",
+    "t": "Playground In A Lake",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "The Neighbourhood",
+    "t": "Chip Chrome & The Mono-Tones",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Ken Pomeroy",
+    "t": "Cruel Joke",
+    "y": 2025,
+    "n": 4
+   },
+   {
+    "a": "Tim Hecker",
+    "t": "Virgins",
+    "y": 2013,
+    "n": 11
+   },
+   {
+    "a": "Black Belt Eagle Scout",
+    "t": "At the Party with My Brown Friends",
+    "y": 2019,
+    "n": 3
+   },
+   {
+    "a": "Judith Hamann",
+    "t": "Days Collapse",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Ron Miles",
+    "t": "Old Main Chapel",
+    "y": 2024,
+    "n": 1
+   },
+   {
+    "a": "Samory I",
+    "t": "Strength",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Goon",
+    "t": "Dream 3",
+    "y": 2025,
+    "n": 2
+   },
+   {
+    "a": "Nas",
+    "t": "King's Disease II",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Silvana Estrada",
+    "t": "Vendrán Suaves Lluvias",
+    "y": 2025,
+    "n": 5
+   },
+   {
+    "a": "NLE Choppa",
+    "t": "Top Shotta",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "King Vision Ultra",
+    "t": "Pain of Mind",
+    "y": 2018,
+    "n": 1
+   },
+   {
+    "a": "Victoria Canal",
+    "t": "Slowly, It Dawns",
+    "y": 2025,
+    "n": 2
+   },
+   {
+    "a": "Hen Ogledd",
+    "t": "Free Humans",
+    "y": 2020,
+    "n": 2
+   },
+   {
+    "a": "A$AP Ferg",
+    "t": "Always Strive and Prosper",
+    "y": 2016,
+    "n": 1
+   },
+   {
+    "a": "Jax",
+    "t": "Dear Joe,",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Adia Victoria",
+    "t": "Silences",
+    "y": 2019,
+    "n": 2
+   },
+   {
+    "a": "Morcheeba",
+    "t": "Blackest Blue",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Mean Mistreater",
+    "t": "Do or Die",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Bonny Light Horseman",
+    "t": "Bonny Light Horseman",
+    "y": 2020,
+    "n": 10
+   },
+   {
+    "a": "Tricky",
+    "t": "Fall to Pieces",
+    "y": 2020,
+    "n": 3
+   },
+   {
+    "a": "Sheff G",
+    "t": "One and Only",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Bill Orcutt",
+    "t": "A New Way to Pay Old Debts",
+    "y": 2011,
+    "n": 1
+   },
+   {
+    "a": "MXLX",
+    "t": "Nebula Rasa",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Wiki",
+    "t": "Lil Me",
+    "y": 2015,
+    "n": 1
+   },
+   {
+    "a": "Future Islands",
+    "t": "People Who Aren’t There Anymore",
+    "y": 2024,
+    "n": 2
+   },
+   {
+    "a": "Graham Lambkin & Jason Lescalleet",
+    "t": "Photographs",
+    "y": 2013,
+    "n": 2
+   },
+   {
+    "a": "The Red Clay Strays",
+    "t": "Made by These Moments",
+    "y": 2024,
+    "n": 2
+   },
+   {
+    "a": "Feist",
+    "t": "The Bad in Each Other",
+    "y": 2011,
+    "n": 1
+   },
+   {
+    "a": "Creeper",
+    "t": "Sanguivore",
+    "y": 2023,
+    "n": 2
+   },
+   {
+    "a": "Drab City",
+    "t": "Good Songs For Bad People",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Studio Electrophonique",
+    "t": "Studio Electrophonique",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Motionless in White",
+    "t": "Scoring the End of the World",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Witchcraft",
+    "t": "Legend",
+    "y": 2012,
+    "n": 1
+   },
+   {
+    "a": "Broken Records",
+    "t": "The Dreamless Sleep Of The 1990s",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Dumb",
+    "t": "Pray 4 Tomorrow",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Foxes In Fiction",
+    "t": "Trillium Killer",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "Car Seat Headrest",
+    "t": "Making a Door Less Open",
+    "y": 2020,
+    "n": 6
+   },
+   {
+    "a": "Typhoon",
+    "t": "White Lighter",
+    "y": 2013,
+    "n": 2
+   },
+   {
+    "a": "Royce da 5'9\"",
+    "t": "The Allegory",
+    "y": 2020,
+    "n": 2
+   },
+   {
+    "a": "Mt. Joy",
+    "t": "Hope We Have Fun",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Perez",
+    "t": "Saltos",
+    "y": 2015,
+    "n": 1
+   },
+   {
+    "a": "African-American Sound Recordings",
+    "t": "Hits of Ash",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Sprints",
+    "t": "All That Is Over",
+    "y": 2025,
+    "n": 6
+   },
+   {
+    "a": "These New Puritans",
+    "t": "Field of Reeds",
+    "y": 2013,
+    "n": 11
+   },
+   {
+    "a": "Taper's Choice",
+    "t": "Choice Tapes Vol. 3",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Emma Anderson",
+    "t": "Pearlies",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Iggy Pop",
+    "t": "Free",
+    "y": 2019,
+    "n": 2
+   },
+   {
+    "a": "Xpropaganda",
+    "t": "Heart Is Strange",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Muzz",
+    "t": "Muzz",
+    "y": 2020,
+    "n": 2
+   },
+   {
+    "a": "BC Camplight",
+    "t": "The Last Rotation of Earth",
+    "y": 2023,
+    "n": 5
+   },
+   {
+    "a": "Beatie Wolfe and Brian Eno",
+    "t": "Liminal",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Jim O’Rourke",
+    "t": "Steamroom 52",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Steve Adamyk Band",
+    "t": "Graceland",
+    "y": 2016,
+    "n": 1
+   },
+   {
+    "a": "Arca",
+    "t": "KicK iii",
+    "y": 2021,
+    "n": 2
+   },
+   {
+    "a": "PLANNINGTOROCK",
+    "t": "Powerhouse",
+    "y": 2018,
+    "n": 1
+   },
+   {
+    "a": "Allegaeon",
+    "t": "Damnum",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Quelle Chris",
+    "t": "Being You Is Great, I Wish I Could Be You More Often",
+    "y": 2017,
+    "n": 1
+   },
+   {
+    "a": "For Those I Love",
+    "t": "For Those I Love",
+    "y": 2021,
+    "n": 11
+   },
+   {
+    "a": "Charley Crockett",
+    "t": "$10 Cowboy",
+    "y": 2024,
+    "n": 6
+   },
+   {
+    "a": "redveil",
+    "t": "learn 2 swim",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Algiers",
+    "t": "There Is No Year",
+    "y": 2020,
+    "n": 3
+   },
+   {
+    "a": "Alice Cooper",
+    "t": "Road",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Lyra Pramuk",
+    "t": "Fountain",
+    "y": 2020,
+    "n": 5
+   },
+   {
+    "a": "X",
+    "t": "Smoke & Fiction",
+    "y": 2024,
+    "n": 4
+   },
+   {
+    "a": "Pacifica",
+    "t": "In Your Face!",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Erland Cooper",
+    "t": "Solan Goose",
+    "y": 2018,
+    "n": 1
+   },
+   {
+    "a": "Drugdealer",
+    "t": "Raw Honey",
+    "y": 2019,
+    "n": 4
+   },
+   {
+    "a": "Jamie Woon",
+    "t": "Making Time",
+    "y": 2015,
+    "n": 1
+   },
+   {
+    "a": "Thievery Corporation",
+    "t": "The Temple of I & I",
+    "y": 2017,
+    "n": 1
+   },
+   {
+    "a": "Guðmundur Steinn Gunnarsson",
+    "t": "Stífluhringurinn",
+    "y": 2024,
+    "n": 1
+   },
+   {
+    "a": "Grumbling Fur",
+    "t": "Furfour",
+    "y": 2016,
+    "n": 1
+   },
+   {
+    "a": "Protest the Hero",
+    "t": "Scurrilous",
+    "y": 2011,
+    "n": 1
+   },
+   {
+    "a": "Deaf Center",
+    "t": "Owl Splinters",
+    "y": 2011,
+    "n": 1
+   },
+   {
+    "a": "St. Vincent",
+    "t": "St. Vincent",
+    "y": 2014,
+    "n": 27
+   },
+   {
+    "a": "Laura Cannell",
+    "t": "Antiphony of the Trees",
+    "y": 2022,
+    "n": 2
+   },
+   {
+    "a": "Insecure Men",
+    "t": "A Man For All Seasons",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "My Idea",
+    "t": "That's My Idea",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Ithaca",
+    "t": "The Language Of Injury",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "Daisy Rickman",
+    "t": "Howl",
+    "y": 2024,
+    "n": 1
+   },
+   {
+    "a": "Oï les Ox",
+    "t": "Crooner qui coule sous les clous",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Three Days Grace",
+    "t": "Alienation",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Teyana Taylor",
+    "t": "The Album",
+    "y": 2020,
+    "n": 4
+   },
+   {
+    "a": "Liberez",
+    "t": "Way Through Vulnerability",
+    "y": 2018,
+    "n": 1
+   },
+   {
+    "a": "Leo Chadburn",
+    "t": "Sleep in the Shadow of the Alternator",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "METZ",
+    "t": "II",
+    "y": 2015,
+    "n": 3
+   },
+   {
+    "a": "Kyle Morton",
+    "t": "What Will Destroy You",
+    "y": 2016,
+    "n": 1
+   },
+   {
+    "a": "Greg Mendez",
+    "t": "Greg Mendez",
+    "y": 2023,
+    "n": 6
+   },
+   {
+    "a": "Mac Miller",
+    "t": "Circles",
+    "y": 2020,
+    "n": 18
+   },
+   {
+    "a": "Chicago Farmer",
+    "t": "Flyover Country",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Dougie Poole",
+    "t": "The Freelancer's Blues",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Sprints",
+    "t": "Letter to Self",
+    "y": 2024,
+    "n": 17
+   },
+   {
+    "a": "Melvins",
+    "t": "Tarantula Heart",
+    "y": 2024,
+    "n": 1
+   },
+   {
+    "a": "Neil Young",
+    "t": "Homegrown",
+    "y": 2020,
+    "n": 3
+   },
+   {
+    "a": "Lee Baggett",
+    "t": "Waves for a Begull",
+    "y": 2024,
+    "n": 2
+   },
+   {
+    "a": "Kindness",
+    "t": "Something Like a War",
+    "y": 2019,
+    "n": 2
+   },
+   {
+    "a": "Another Michael",
+    "t": "New Music and Big Pop",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Digga D",
+    "t": "Noughty by Nature",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Cuco",
+    "t": "Ridin'",
+    "y": 2025,
+    "n": 2
+   },
+   {
+    "a": "Starlicker",
+    "t": "Double Demon",
+    "y": 2011,
+    "n": 1
+   },
+   {
+    "a": "Eros",
+    "t": "Your Truth is a Lie",
+    "y": 2024,
+    "n": 1
+   },
+   {
+    "a": "Charli XCX",
+    "t": "Number 1 Angel",
+    "y": 2017,
+    "n": 9
+   },
+   {
+    "a": "Fishbach",
+    "t": "À ta merci",
+    "y": 2017,
+    "n": 1
+   },
+   {
+    "a": "Rammstein",
+    "t": "Rammstein",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "Celeste",
+    "t": "Woman Of Faces",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Future and Metro Boomin",
+    "t": "We Still Don't Trust You",
+    "y": 2024,
+    "n": 4
+   },
+   {
+    "a": "Busy Signal",
+    "t": "Reggae Music Again",
+    "y": 2012,
+    "n": 1
+   },
+   {
+    "a": "Rex Orange County",
+    "t": "Pony",
+    "y": 2019,
+    "n": 5
+   },
+   {
+    "a": "Bill Orcutt",
+    "t": "Jump On It",
+    "y": 2023,
+    "n": 4
+   },
+   {
+    "a": "Bad Pelicans",
+    "t": "Eternal Life Now",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "The Hard Quartet",
+    "t": "The Hard Quartet",
+    "y": 2024,
+    "n": 11
+   },
+   {
+    "a": "Jadu Heart",
+    "t": "Hyper Romance",
+    "y": 2020,
+    "n": 1
+   },
+   {
+    "a": "Dexys",
+    "t": "Let the Record Show: Dexys Do Irish and Country Soul",
+    "y": 2016,
+    "n": 1
+   },
+   {
+    "a": "Ghost Light",
+    "t": "Best Kept Secrets",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "Lost Crowns",
+    "t": "The Heart Is In The Body",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Moiré",
+    "t": "Shelter",
+    "y": 2014,
+    "n": 1
+   },
+   {
+    "a": "Andrew Bird",
+    "t": "My Finest Work Yet",
+    "y": 2019,
+    "n": 2
+   },
+   {
+    "a": "Blackbraid",
+    "t": "Blackbraid III",
+    "y": 2025,
+    "n": 2
+   },
+   {
+    "a": "Jimmy Buffett",
+    "t": "Equal Strain on All Parts",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Jason Isbell and The 400 Unit",
+    "t": "Reunions",
+    "y": 2020,
+    "n": 22
+   },
+   {
+    "a": "Pallbearer",
+    "t": "Sorrow and Extinction",
+    "y": 2012,
+    "n": 6
+   },
+   {
+    "a": "Feid",
+    "t": "Feliz Cumpleaños Ferxxo, Te Pirateamos El Álbum",
+    "y": 2022,
+    "n": 2
+   },
+   {
+    "a": "Fear of Men",
+    "t": "Fall Forever",
+    "y": 2016,
+    "n": 2
+   },
+   {
+    "a": "Neton Vega",
+    "t": "Mi Vida Mi Muerte",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Szun Waves",
+    "t": "New Hymn to Freedom",
+    "y": 2018,
+    "n": 2
+   },
+   {
+    "a": "Scuba",
+    "t": "Personality",
+    "y": 2012,
+    "n": 1
+   },
+   {
+    "a": "Dawn Richard",
+    "t": "Blackheart",
+    "y": 2015,
+    "n": 5
+   },
+   {
+    "a": "Zhao Cong",
+    "t": "55355",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Cate Le Bon",
+    "t": "Michelangelo Dying",
+    "y": 2025,
+    "n": 9
+   },
+   {
+    "a": "Oh Sees",
+    "t": "Smote Reverser",
+    "y": 2018,
+    "n": 1
+   },
+   {
+    "a": "Sam Phillips",
+    "t": "Push Any Button",
+    "y": 2013,
+    "n": 1
+   },
+   {
+    "a": "Greet Death",
+    "t": "New Hell",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "Selena Gomez and Benny Blanco",
+    "t": "I Said I Love You First",
+    "y": 2025,
+    "n": 1
+   },
+   {
+    "a": "Bibio",
+    "t": "Mind Bokeh",
+    "y": 2011,
+    "n": 3
+   },
+   {
+    "a": "Jam City",
+    "t": "Classical Curves",
+    "y": 2012,
+    "n": 4
+   },
+   {
+    "a": "Wild Flag",
+    "t": "Wild Flag",
+    "y": 2011,
+    "n": 26
+   },
+   {
+    "a": "Cloud Rat",
+    "t": "Pollinator",
+    "y": 2019,
+    "n": 1
+   },
+   {
+    "a": "William Parker",
+    "t": "Mayan Space Station",
+    "y": 2021,
+    "n": 2
+   },
+   {
+    "a": "Clarice Assad, Sérgio Assad & Third Coast Percussion",
+    "t": "Archetypes",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Chris Cohen",
+    "t": "Paint a Room",
+    "y": 2024,
+    "n": 1
+   },
+   {
+    "a": "Micachu & The Shapes",
+    "t": "Never",
+    "y": 2012,
+    "n": 3
+   },
+   {
+    "a": "Nick Hakim",
+    "t": "Cometa",
+    "y": 2022,
+    "n": 4
+   },
+   {
+    "a": "Lust$ickPuppy",
+    "t": "Carousel from Hell",
+    "y": 2024,
+    "n": 2
+   },
+   {
+    "a": "Panda Bear",
+    "t": "Panda Bear Meets the Grim Reaper",
+    "y": 2015,
+    "n": 12
+   },
+   {
+    "a": "Crying",
+    "t": "Beyond the Fleeting Gales",
+    "y": 2016,
+    "n": 2
+   },
+   {
+    "a": "Castevet",
+    "t": "Obsian",
+    "y": 2013,
+    "n": 1
+   },
+   {
+    "a": "Revelators Sound System",
+    "t": "Revelators",
+    "y": 2022,
+    "n": 4
+   },
+   {
+    "a": "Davila 666",
+    "t": "Tan Bajo",
+    "y": 2011,
+    "n": 1
+   },
+   {
+    "a": "Comfort",
+    "t": "What's Bad Enough?",
+    "y": 2023,
+    "n": 1
+   },
+   {
+    "a": "Kelley Stoltz",
+    "t": "Antique Glow",
+    "y": 2021,
+    "n": 1
+   },
+   {
+    "a": "Kemper Norton",
+    "t": "Toll",
+    "y": 2016,
+    "n": 1
+   },
+   {
+    "a": "Dream Widow",
+    "t": "Dream Widow",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Les Amazones d’Afrique",
+    "t": "Musow Danse",
+    "y": 2024,
+    "n": 3
+   },
+   {
+    "a": "Nerina Pallot",
+    "t": "I Don't Know What I'm Doing",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Becky Warren",
+    "t": "Undesirable",
+    "y": 2018,
+    "n": 2
+   },
+   {
+    "a": "Dean Blunt",
+    "t": "Black Metal",
+    "y": 2014,
+    "n": 6
+   },
+   {
+    "a": "Austra",
+    "t": "Feel It Break",
+    "y": 2011,
+    "n": 12
+   },
+   {
+    "a": "Dj Python",
+    "t": "Dulce Compañia",
+    "y": 2017,
+    "n": 2
+   },
+   {
+    "a": "Becky G",
+    "t": "Esquemas",
+    "y": 2022,
+    "n": 1
+   },
+   {
+    "a": "Bitchin Bajas",
+    "t": "Switched On Ra",
+    "y": 2021,
+    "n": 1
+   }
+  ],
+  "spots": [
+   {
+    "p": "Treble",
+    "y": 2023,
+    "r": 12,
+    "a": "Bully",
+    "t": "Lucky for You",
+    "n": 16
+   },
+   {
+    "p": "Clash",
+    "y": 2022,
+    "r": 44,
+    "a": "Tears for Fears",
+    "t": "The Tipping Point",
+    "n": 9
+   },
+   {
+    "p": "Wilco",
+    "y": 2025,
+    "r": null,
+    "a": "Mekons",
+    "t": "Horror",
+    "n": 4
+   },
+   {
+    "p": "Albumism",
+    "y": 2025,
+    "r": 40,
+    "a": "Sarah McLachlan",
+    "t": "Better Broken",
+    "n": 0
+   },
+   {
+    "p": "Consequence of Sound",
+    "y": 2014,
+    "r": 18,
+    "a": "Beyoncé",
+    "t": "Beyoncé",
+    "n": 4
+   },
+   {
+    "p": "Hanif Abdurraqib",
+    "y": 2023,
+    "r": 97,
+    "a": "Racetraitor",
+    "t": "Creation and the Timeless Order of Things",
+    "n": 0
+   },
+   {
+    "p": "The Alternative",
+    "y": 2017,
+    "r": 27,
+    "a": "Wild Pink",
+    "t": "Wild Pink",
+    "n": 0
+   },
+   {
+    "p": "Paste",
+    "y": 2021,
+    "r": 35,
+    "a": "Gojira",
+    "t": "Fortitude",
+    "n": 3
+   },
+   {
+    "p": "Uproxx",
+    "y": 2023,
+    "r": null,
+    "a": "The National",
+    "t": "First Two Pages of Frankenstein",
+    "n": 7
+   },
+   {
+    "p": "Aquarium Drunkard",
+    "y": 2014,
+    "r": null,
+    "a": "Swans",
+    "t": "To Be Kind",
+    "n": 20
+   },
+   {
+    "p": "BBC Radio 6 Music",
+    "y": 2023,
+    "r": null,
+    "a": "Irreversible Entanglements",
+    "t": "Protect Your Light",
+    "n": 4
+   },
+   {
+    "p": "Independent",
+    "y": 2025,
+    "r": 18,
+    "a": "Jim Legxacy",
+    "t": "Black British Music",
+    "n": 20
+   },
+   {
+    "p": "KCRW",
+    "y": 2022,
+    "r": 21,
+    "a": "Nick Hakim",
+    "t": "Cometa",
+    "n": 3
+   },
+   {
+    "p": "Vibe",
+    "y": 2018,
+    "r": 19,
+    "a": "Nipsey Hussle",
+    "t": "Victory Lap",
+    "n": 4
+   },
+   {
+    "p": "Spin",
+    "y": 2012,
+    "r": 1,
+    "a": "Frank Ocean",
+    "t": "Channel Orange",
+    "n": 50
+   },
+   {
+    "p": "Quietus",
+    "y": 2020,
+    "r": 70,
+    "a": "Emma Ruth Rundle & Thou",
+    "t": "May Our Chambers Be Full",
+    "n": 3
+   },
+   {
+    "p": "Loud And Quiet",
+    "y": 2024,
+    "r": 3,
+    "a": "Mabe Fratti",
+    "t": "Sentir Que No Sabes",
+    "n": 15
+   },
+   {
+    "p": "Clash",
+    "y": 2015,
+    "r": 3,
+    "a": "Grimes",
+    "t": "Art Angels",
+    "n": 31
+   },
+   {
+    "p": "Consequence of Sound",
+    "y": 2014,
+    "r": 50,
+    "a": "Merchandise",
+    "t": "After the End",
+    "n": 5
+   },
+   {
+    "p": "Pitchfork",
+    "y": 2023,
+    "r": 23,
+    "a": "Mitski",
+    "t": "The Land Is Inhospitable and So Are We",
+    "n": 56
+   },
+   {
+    "p": "Amanda Petrusich: New Yorker",
+    "y": 2018,
+    "r": null,
+    "a": "Mountain Man",
+    "t": "Magic Ship",
+    "n": 0
+   },
+   {
+    "p": "NPR Music",
+    "y": 2022,
+    "r": 26,
+    "a": "Asake",
+    "t": "Mr. Money with the Vibe",
+    "n": 4
+   },
+   {
+    "p": "Les Inrocks",
+    "y": 2020,
+    "r": 39,
+    "a": "The Avalanches",
+    "t": "We Will Always Love You",
+    "n": 3
+   },
+   {
+    "p": "Vinyl Me, Please",
+    "y": 2020,
+    "r": null,
+    "a": "Lil Uzi Vert",
+    "t": "Eternal Atake",
+    "n": 20
+   },
+   {
+    "p": "Village Voice: Pazz & Jop",
+    "y": 2015,
+    "r": 97,
+    "a": "Beauty Pill",
+    "t": "Describes Things As They Are",
+    "n": 1
+   },
+   {
+    "p": "The Wire",
+    "y": 2022,
+    "r": 23,
+    "a": "Hudson Mohawke",
+    "t": "Cry Sugar",
+    "n": 2
+   },
+   {
+    "p": "Dennis Cooper",
+    "y": 2016,
+    "r": null,
+    "a": "Frank Ocean",
+    "t": "Blond",
+    "n": 40
+   },
+   {
+    "p": "Far Out",
+    "y": 2020,
+    "r": 27,
+    "a": "The Weeknd",
+    "t": "After Hours",
+    "n": 19
+   },
+   {
+    "p": "Under the Radar",
+    "y": 2011,
+    "r": 75,
+    "a": "Bonnie “Prince” Billy",
+    "t": "Wolfroy Goes to Town",
+    "n": 1
+   },
+   {
+    "p": "Consequence of Sound",
+    "y": 2013,
+    "r": 36,
+    "a": "Waxahatchee",
+    "t": "Cerulean Salt",
+    "n": 10
+   },
+   {
+    "p": "Clash",
+    "y": 2020,
+    "r": 7,
+    "a": "Benny the Butcher",
+    "t": "Burden of Proof",
+    "n": 8
+   },
+   {
+    "p": "A.V. Club",
+    "y": 2012,
+    "r": 21,
+    "a": "Bob Dylan",
+    "t": "Tempest",
+    "n": 14
+   },
+   {
+    "p": "Robert Christgau: Barnes & Noble Review",
+    "y": 2012,
+    "r": 98,
+    "a": "Joan Soriano",
+    "t": "La Familia Soriano",
+    "n": 0
+   },
+   {
+    "p": "Steven Hyden: Uproxx",
+    "y": 2019,
+    "r": 20,
+    "a": "Thom Yorke",
+    "t": "Anima",
+    "n": 13
+   },
+   {
+    "p": "AllMusic",
+    "y": 2024,
+    "r": null,
+    "a": "Shawn Mendes",
+    "t": "Shawn",
+    "n": 0
+   },
+   {
+    "p": "Jon Caramanica: New York Times",
+    "y": 2019,
+    "r": 12,
+    "a": "Summer Walker",
+    "t": "Over It",
+    "n": 10
+   },
+   {
+    "p": "Sasha Frere-Jones",
+    "y": 2011,
+    "r": null,
+    "a": "Gotye",
+    "t": "Making Mirrors",
+    "n": 2
+   },
+   {
+    "p": "Prefix",
+    "y": 2011,
+    "r": 49,
+    "a": "Mogwai",
+    "t": "Hardcore Will Never Die, But You Will",
+    "n": 6
+   },
+   {
+    "p": "Bob Boilen: NPR",
+    "y": 2022,
+    "r": 12,
+    "a": "Wilco",
+    "t": "Cruel Country",
+    "n": 9
+   },
+   {
+    "p": "Uncut",
+    "y": 2021,
+    "r": 15,
+    "a": "Mogwai",
+    "t": "As the Love Continues",
+    "n": 11
+   },
+   {
+    "p": "American Songwriter",
+    "y": 2019,
+    "r": null,
+    "a": "The Raconteurs",
+    "t": "Help Us Stranger",
+    "n": 6
+   },
+   {
+    "p": "Under the Radar",
+    "y": 2025,
+    "r": 20,
+    "a": "Destroyer",
+    "t": "Dan's Boogie",
+    "n": 7
+   },
+   {
+    "p": "Flood",
+    "y": 2018,
+    "r": 17,
+    "a": "Arctic Monkeys",
+    "t": "Tranquility Base Hotel & Casino",
+    "n": 23
+   },
+   {
+    "p": "Vinyl Me, Please",
+    "y": 2021,
+    "r": null,
+    "a": "Magdalena Bay",
+    "t": "Mercurial World",
+    "n": 8
+   },
+   {
+    "p": "Vibe",
+    "y": 2019,
+    "r": 1,
+    "a": "Ari Lennox",
+    "t": "Shea Butter Baby",
+    "n": 7
+   },
+   {
+    "p": "Cokemachineglow",
+    "y": 2014,
+    "r": null,
+    "a": "Adult Jazz",
+    "t": "Gist Is",
+    "n": 2
+   },
+   {
+    "p": "Gigwise",
+    "y": 2022,
+    "r": 15,
+    "a": "Nilüfer Yanya",
+    "t": "Painless",
+    "n": 27
+   },
+   {
+    "p": "NPR Music",
+    "y": 2021,
+    "r": 21,
+    "a": "Low",
+    "t": "Hey What",
+    "n": 43
+   },
+   {
+    "p": "PopMatters",
+    "y": 2023,
+    "r": 65,
+    "a": "Maisie Peters",
+    "t": "The Good Witch",
+    "n": 3
+   },
+   {
+    "p": "Vinyl Factory",
+    "y": 2024,
+    "r": 46,
+    "a": "LWS",
+    "t": "Palloon EP",
+    "n": 0
+   },
+   {
+    "p": "Slant",
+    "y": 2015,
+    "r": 17,
+    "a": "Young Thug",
+    "t": "Barter 6",
+    "n": 9
+   },
+   {
+    "p": "Under the Radar",
+    "y": 2015,
+    "r": 3,
+    "a": "Wolf Alice",
+    "t": "My Love Is Cool",
+    "n": 7
+   },
+   {
+    "p": "Quietus",
+    "y": 2023,
+    "r": 42,
+    "a": "Babau",
+    "t": "Flatland Explorations Vol.2",
+    "n": 0
+   },
+   {
+    "p": "Bitter Southerner",
+    "y": 2022,
+    "r": 18,
+    "a": "Rod Wave",
+    "t": "Beautiful Mind",
+    "n": 1
+   },
+   {
+    "p": "Uncut",
+    "y": 2016,
+    "r": 64,
+    "a": "Gruff Rhys",
+    "t": "Set Fire to the Stars",
+    "n": 0
+   },
+   {
+    "p": "Brooklyn Vegan",
+    "y": 2021,
+    "r": 40,
+    "a": "Knocked Loose",
+    "t": "A Tear In The Fabric Of Life",
+    "n": 1
+   },
+   {
+    "p": "Atwood Magazine",
+    "y": 2024,
+    "r": null,
+    "a": "State Faults",
+    "t": "Children Of The Moon",
+    "n": 2
+   },
+   {
+    "p": "Brooklyn Vegan",
+    "y": 2019,
+    "r": 21,
+    "a": "Solange",
+    "t": "When I Get Home",
+    "n": 36
+   },
+   {
+    "p": "The Wire",
+    "y": 2021,
+    "r": 18,
+    "a": "The Bug",
+    "t": "Fire",
+    "n": 7
+   },
+   {
+    "p": "BBC Radio 6 Music",
+    "y": 2023,
+    "r": null,
+    "a": "Little Dragon",
+    "t": "Slugs of Love",
+    "n": 2
+   },
+   {
+    "p": "Magnet",
+    "y": 2017,
+    "r": 20,
+    "a": "Perfume Genius",
+    "t": "No Shape",
+    "n": 36
+   },
+   {
+    "p": "Hanif Abdurraqib",
+    "y": 2025,
+    "r": 13,
+    "a": "Divide and Dissolve",
+    "t": "Insatiable",
+    "n": 1
+   },
+   {
+    "p": "Niall Byrne: Nialler9",
+    "y": 2025,
+    "r": 6,
+    "a": "Geese",
+    "t": "Getting Killed",
+    "n": 74
+   },
+   {
+    "p": "musicOMH",
+    "y": 2012,
+    "r": 86,
+    "a": "Fixers",
+    "t": "We’ll Be The Moon",
+    "n": 0
+   },
+   {
+    "p": "Under the Radar",
+    "y": 2023,
+    "r": 20,
+    "a": "Blondshell",
+    "t": "Blondshell",
+    "n": 21
+   },
+   {
+    "p": "Craig Jenkins: New York",
+    "y": 2020,
+    "r": 9,
+    "a": "Lil Uzi Vert",
+    "t": "Lil Uzi Vert Vs. The World",
+    "n": 1
+   },
+   {
+    "p": "NME",
+    "y": 2011,
+    "r": 20,
+    "a": "Radiohead",
+    "t": "The King of Limbs",
+    "n": 38
+   },
+   {
+    "p": "Brooklyn Vegan",
+    "y": 2016,
+    "r": 27,
+    "a": "Sturgill Simpson",
+    "t": "A Sailor’s Guide to Earth",
+    "n": 14
+   },
+   {
+    "p": "Carl Wilson: Slate",
+    "y": 2024,
+    "r": null,
+    "a": "Mary Halvorson",
+    "t": "Cloudward",
+    "n": 2
+   },
+   {
+    "p": "Time",
+    "y": 2015,
+    "r": 9,
+    "a": "Jamie xx",
+    "t": "In Colour",
+    "n": 30
+   },
+   {
+    "p": "American Songwriter",
+    "y": 2011,
+    "r": 32,
+    "a": "The Decemberists",
+    "t": "The King is Dead",
+    "n": 18
+   },
+   {
+    "p": "KCRW",
+    "y": 2024,
+    "r": 13,
+    "a": "The Cure",
+    "t": "Songs of a Lost World",
+    "n": 69
+   },
+   {
+    "p": "Hanif Abdurraqib",
+    "y": 2023,
+    "r": 29,
+    "a": "Rahill",
+    "t": "Flowers At Your Feet",
+    "n": 2
+   },
+   {
+    "p": "Rise",
+    "y": 2011,
+    "r": 50,
+    "a": "Summer Camp",
+    "t": "Welcome to Condale",
+    "n": 4
+   },
+   {
+    "p": "Dennis Cooper",
+    "y": 2021,
+    "r": null,
+    "a": "Cub Scout Bowling Pins",
+    "t": "Clang Clang Ho",
+    "n": 1
+   },
+   {
+    "p": "Stephen Thomas Erlewine",
+    "y": 2024,
+    "r": 32,
+    "a": "Miranda Lambert",
+    "t": "Postcards from Texas",
+    "n": 3
+   },
+   {
+    "p": "Drowned in Sound",
+    "y": 2016,
+    "r": 15,
+    "a": "Danny Brown",
+    "t": "Atrocity Exhibition",
+    "n": 27
+   },
+   {
+    "p": "Still Listening",
+    "y": 2022,
+    "r": 14,
+    "a": "Little Simz",
+    "t": "No Thank You",
+    "n": 2
+   },
+   {
+    "p": "Niall Byrne: Nialler9",
+    "y": 2025,
+    "r": 10,
+    "a": "Little Simz",
+    "t": "Lotus",
+    "n": 34
+   },
+   {
+    "p": "Hanif Abdurraqib",
+    "y": 2025,
+    "r": 20,
+    "a": "ShrapKnel & Mike Ladd",
+    "t": "Saisir Le Feu",
+    "n": 1
+   },
+   {
+    "p": "Drowned in Sound",
+    "y": 2011,
+    "r": 34,
+    "a": "My Brightest Diamond",
+    "t": "All Things Will Unwind",
+    "n": 1
+   },
+   {
+    "p": "Pitchfork",
+    "y": 2014,
+    "r": 3,
+    "a": "The War on Drugs",
+    "t": "Lost in the Dream",
+    "n": 25
+   },
+   {
+    "p": "AllMusic",
+    "y": 2024,
+    "r": null,
+    "a": "Immanuel Wilkins",
+    "t": "Blues Blood",
+    "n": 2
+   },
+   {
+    "p": "Exclaim",
+    "y": 2022,
+    "r": 20,
+    "a": "Pierre Kwenders",
+    "t": "José Louis and the Paradox of Love",
+    "n": 1
+   },
+   {
+    "p": "Rolling Stone",
+    "y": 2016,
+    "r": 50,
+    "a": "Death Grips",
+    "t": "Bottomless Pit",
+    "n": 1
+   },
+   {
+    "p": "PopMatters",
+    "y": 2022,
+    "r": 2,
+    "a": "Jack White",
+    "t": "Fear of the Dawn",
+    "n": 6
+   },
+   {
+    "p": "A.V. Club",
+    "y": 2014,
+    "r": 5,
+    "a": "Sharon Van Etten",
+    "t": "Are We There",
+    "n": 23
+   },
+   {
+    "p": "Clash",
+    "y": 2015,
+    "r": 21,
+    "a": "Little Simz",
+    "t": "A Curious Tale of Trials + Persons",
+    "n": 2
+   },
+   {
+    "p": "Glide",
+    "y": 2024,
+    "r": null,
+    "a": "Johnny Blue Skies",
+    "t": "Passage du Desir",
+    "n": 23
+   },
+   {
+    "p": "Jordan Cronk",
+    "y": 2016,
+    "r": 1,
+    "a": "The Hotelier",
+    "t": "Goodness",
+    "n": 7
+   },
+   {
+    "p": "Clash",
+    "y": 2020,
+    "r": 48,
+    "a": "Ojerime",
+    "t": "B4 I Breakdown",
+    "n": 0
+   },
+   {
+    "p": "Village Voice: Pazz & Jop",
+    "y": 2018,
+    "r": 9,
+    "a": "Parquet Courts",
+    "t": "Wide Awake!",
+    "n": 30
+   },
+   {
+    "p": "Under the Radar",
+    "y": 2021,
+    "r": 46,
+    "a": "Gruff Rhys",
+    "t": "Seeking New Gods",
+    "n": 1
+   },
+   {
+    "p": "Ultimate Classic Rock",
+    "y": 2022,
+    "r": 12,
+    "a": "Neil Young with Crazy horse",
+    "t": "World Record",
+    "n": 1
+   },
+   {
+    "p": "Uproxx",
+    "y": 2020,
+    "r": 23,
+    "a": "Charli XCX",
+    "t": "How I'm Feeling Now",
+    "n": 29
+   },
+   {
+    "p": "Douglas Wolk: Time",
+    "y": 2012,
+    "r": 1,
+    "a": "Fiona Apple",
+    "t": "The Idler Wheel…",
+    "n": 27
+   },
+   {
+    "p": "Chris Molanphy: Slate",
+    "y": 2020,
+    "r": 5,
+    "a": "Jessie Ware",
+    "t": "What's Your Pleasure?",
+    "n": 32
+   },
+   {
+    "p": "Atlantic",
+    "y": 2018,
+    "r": null,
+    "a": "Amanda Shires",
+    "t": "To the Sunset",
+    "n": 9
+   },
+   {
+    "p": "Tiny Mix Tapes",
+    "y": 2016,
+    "r": 48,
+    "a": "Ka",
+    "t": "Honor Killed the Samurai",
+    "n": 3
+   },
+   {
+    "p": "Vice: Noisey",
+    "y": 2019,
+    "r": 42,
+    "a": "Mozzy",
+    "t": "Internal Affairs",
+    "n": 0
+   },
+   {
+    "p": "Consequence of Sound",
+    "y": 2015,
+    "r": 36,
+    "a": "Alabama Shakes",
+    "t": "Sound & Color",
+    "n": 19
+   },
+   {
+    "p": "Northern Transmissions",
+    "y": 2017,
+    "r": 6,
+    "a": "Protomartyr",
+    "t": "Relatives in Descent",
+    "n": 17
+   },
+   {
+    "p": "Rolling Stone",
+    "y": 2021,
+    "r": 31,
+    "a": "Madlib",
+    "t": "Sound Ancestors",
+    "n": 17
+   },
+   {
+    "p": "Gigwise",
+    "y": 2022,
+    "r": 17,
+    "a": "Kendrick Lamar",
+    "t": "Mr. Morale & the Big Steppers",
+    "n": 53
+   },
+   {
+    "p": "Gorilla vs. Bear",
+    "y": 2020,
+    "r": 27,
+    "a": "Jessie Ware",
+    "t": "What's Your Pleasure?",
+    "n": 32
+   },
+   {
+    "p": "Vinyl Me, Please",
+    "y": 2018,
+    "r": 12,
+    "a": "Khruangbin",
+    "t": "Con Todo El Mundo",
+    "n": 8
+   },
+   {
+    "p": "Complex",
+    "y": 2021,
+    "r": 45,
+    "a": "Pi'erre Bourne",
+    "t": "The Life of Pi'erre 5",
+    "n": 0
+   },
+   {
+    "p": "Crack",
+    "y": 2015,
+    "r": 85,
+    "a": "Tink",
+    "t": "Winter’s Diary 3",
+    "n": 0
+   },
+   {
+    "p": "Robert Christgau",
+    "y": 2019,
+    "r": 60,
+    "a": "Thiago Nassif",
+    "t": "Três",
+    "n": 0
+   },
+   {
+    "p": "Stereogum",
+    "y": 2022,
+    "r": 50,
+    "a": "Angel Olsen",
+    "t": "Big Time",
+    "n": 32
+   },
+   {
+    "p": "Hanif Abdurraqib",
+    "y": 2022,
+    "r": 42,
+    "a": "foxtails",
+    "t": "Fawn",
+    "n": 1
+   },
+   {
+    "p": "Clash",
+    "y": 2021,
+    "r": 58,
+    "a": "Eris Drew",
+    "t": "Quivering In Time",
+    "n": 6
+   },
+   {
+    "p": "Quietus",
+    "y": 2014,
+    "r": 72,
+    "a": "Anat Ben-David",
+    "t": "Melech",
+    "n": 0
+   },
+   {
+    "p": "Rolling Stone",
+    "y": 2022,
+    "r": 19,
+    "a": "Vince Staples",
+    "t": "Ramona Park Broke My Heart",
+    "n": 12
+   },
+   {
+    "p": "Crack",
+    "y": 2022,
+    "r": 3,
+    "a": "Lil Silva",
+    "t": "Yesterday Is Heavy",
+    "n": 1
+   },
+   {
+    "p": "Village Voice: Pazz & Jop",
+    "y": 2018,
+    "r": 75,
+    "a": "Marianne Faithfull",
+    "t": "Negative Capability",
+    "n": 1
+   },
+   {
+    "p": "Village Voice: Pazz & Jop",
+    "y": 2013,
+    "r": 73,
+    "a": "DJ Rashad",
+    "t": "Double Cup",
+    "n": 8
+   },
+   {
+    "p": "American Songwriter",
+    "y": 2016,
+    "r": 20,
+    "a": "Paul Simon",
+    "t": "Stranger to Stranger",
+    "n": 9
+   },
+   {
+    "p": "Sputnikmusic",
+    "y": 2017,
+    "r": 39,
+    "a": "Blanck Mass",
+    "t": "World Eater",
+    "n": 8
+   },
+   {
+    "p": "Richard Trapunski: NOW",
+    "y": 2011,
+    "r": 5,
+    "a": "The Weeknd",
+    "t": "House of Balloons",
+    "n": 32
+   },
+   {
+    "p": "Guardian",
+    "y": 2012,
+    "r": 20,
+    "a": "Plan B",
+    "t": "Ill Manors",
+    "n": 2
+   },
+   {
+    "p": "NME",
+    "y": 2021,
+    "r": 26,
+    "a": "Chvrches",
+    "t": "Screen Violence",
+    "n": 11
+   },
+   {
+    "p": "AllMusic",
+    "y": 2024,
+    "r": null,
+    "a": "Jamie xx",
+    "t": "In Waves",
+    "n": 22
+   },
+   {
+    "p": "Tyler Andere",
+    "y": 2019,
+    "r": null,
+    "a": "Yohuna",
+    "t": "Mirroring",
+    "n": 0
+   },
+   {
+    "p": "The Line of Best Fit",
+    "y": 2020,
+    "r": 8,
+    "a": "Yves Tumor",
+    "t": "Heaven to a Tortured Mind",
+    "n": 35
+   },
+   {
+    "p": "Hanif Abdurraqib",
+    "y": 2023,
+    "r": 49,
+    "a": "Arlissa",
+    "t": "The OPEN-HEARTED",
+    "n": 0
+   },
+   {
+    "p": "Les Inrocks",
+    "y": 2024,
+    "r": 26,
+    "a": "MGMT",
+    "t": "Loss Of Life",
+    "n": 3
+   },
+   {
+    "p": "Q",
+    "y": 2015,
+    "r": 20,
+    "a": "Everything Everything",
+    "t": "Get To Heaven",
+    "n": 3
+   },
+   {
+    "p": "musicOMH",
+    "y": 2011,
+    "r": 31,
+    "a": "Friendly Fires",
+    "t": "Pala",
+    "n": 6
+   },
+   {
+    "p": "Greg Kot: Chicago Tribune",
+    "y": 2019,
+    "r": 10,
+    "a": "Shana Cleveland",
+    "t": "Night of the Worm Moon",
+    "n": 1
+   },
+   {
+    "p": "FasterLouder",
+    "y": 2015,
+    "r": 42,
+    "a": "Beach House",
+    "t": "Depression Cherry",
+    "n": 16
+   },
+   {
+    "p": "Jennifer Lucy Allan: Quietus",
+    "y": 2019,
+    "r": 4,
+    "a": "Viridian Ensemble",
+    "t": "Trotula",
+    "n": 0
+   },
+   {
+    "p": "Steven J. Horowitz: Variety",
+    "y": 2023,
+    "r": 10,
+    "a": "Jayda G",
+    "t": "Guy",
+    "n": 1
+   },
+   {
+    "p": "Tim Riley",
+    "y": 2025,
+    "r": null,
+    "a": "Lily Allen",
+    "t": "West End Girl",
+    "n": 45
+   },
+   {
+    "p": "Northern Transmissions",
+    "y": 2023,
+    "r": 32,
+    "a": "Yo La Tengo",
+    "t": "This Stupid World",
+    "n": 23
+   },
+   {
+    "p": "Robert Christgau",
+    "y": 2023,
+    "r": 13,
+    "a": "The Feelies",
+    "t": "Some Kinda Love: Performing the Music of the Velvet Underground",
+    "n": 3
+   },
+   {
+    "p": "Crack",
+    "y": 2016,
+    "r": 5,
+    "a": "Show Me the Body",
+    "t": "Body War",
+    "n": 1
+   },
+   {
+    "p": "Crack",
+    "y": 2013,
+    "r": 50,
+    "a": "The Haxan Cloak",
+    "t": "Excavation",
+    "n": 7
+   },
+   {
+    "p": "Anthony Fantano: The Needle Drop",
+    "y": 2024,
+    "r": 43,
+    "a": "Mach-Hommy",
+    "t": "#RICHAXXHAITIAN",
+    "n": 9
+   },
+   {
+    "p": "PopMatters",
+    "y": 2025,
+    "r": 27,
+    "a": "Patterson Hood",
+    "t": "Exploding Trees & Airplane Screams",
+    "n": 4
+   },
+   {
+    "p": "Hanif Abdurraqib",
+    "y": 2018,
+    "r": 42,
+    "a": "Kacey Musgraves",
+    "t": "Golden Hour",
+    "n": 51
+   },
+   {
+    "p": "XXL",
+    "y": 2023,
+    "r": null,
+    "a": "Lil Durk",
+    "t": "Almost Healed",
+    "n": 0
+   },
+   {
+    "p": "Beats Per Minute",
+    "y": 2023,
+    "r": 49,
+    "a": "Protomartyr",
+    "t": "Formal Growth In The Desert",
+    "n": 2
+   },
+   {
+    "p": "Steve Erickson",
+    "y": 2025,
+    "r": null,
+    "a": "Tropical Fuck Storm",
+    "t": "Fairyland Codex",
+    "n": 4
+   },
+   {
+    "p": "American Songwriter",
+    "y": 2016,
+    "r": 27,
+    "a": "Dawes",
+    "t": "We’re All Gonna Die",
+    "n": 1
+   },
+   {
+    "p": "Steven Hyden: Uproxx",
+    "y": 2023,
+    "r": 3,
+    "a": "MJ Lenderman",
+    "t": "And The Wind (Live and Loose​!!)",
+    "n": 0
+   },
+   {
+    "p": "Tiny Mix Tapes",
+    "y": 2018,
+    "r": 1,
+    "a": "Sophie",
+    "t": "Oil of Every Pearl’s Un-Insides",
+    "n": 32
+   },
+   {
+    "p": "Magnet",
+    "y": 2023,
+    "r": 23,
+    "a": "Sufjan Stevens",
+    "t": "Javelin",
+    "n": 57
+   },
+   {
+    "p": "Drowned in Sound",
+    "y": 2017,
+    "r": 28,
+    "a": "Lorde",
+    "t": "Melodrama",
+    "n": 53
+   },
+   {
+    "p": "Les Inrocks",
+    "y": 2024,
+    "r": 20,
+    "a": "Clara Luciani",
+    "t": "Mon sang",
+    "n": 0
+   },
+   {
+    "p": "XXL",
+    "y": 2023,
+    "r": null,
+    "a": "Pi'erre Bourne",
+    "t": "Grails",
+    "n": 0
+   },
+   {
+    "p": "Guardian",
+    "y": 2014,
+    "r": 11,
+    "a": "Mac DeMarco",
+    "t": "Salad Days",
+    "n": 18
+   },
+   {
+    "p": "Billboard",
+    "y": 2013,
+    "r": 15,
+    "a": "Chance The Rapper",
+    "t": "Acid Rap",
+    "n": 14
+   },
+   {
+    "p": "Gorilla vs. Bear",
+    "y": 2017,
+    "r": 11,
+    "a": "Toro y Moi",
+    "t": "Boo Boo",
+    "n": 2
+   },
+   {
+    "p": "Uncut",
+    "y": 2013,
+    "r": 75,
+    "a": "Elton John",
+    "t": "The Diving Board",
+    "n": 2
+   },
+   {
+    "p": "Ultimate Classic Rock",
+    "y": 2021,
+    "r": 28,
+    "a": "Weezer",
+    "t": "OK Human",
+    "n": 1
+   },
+   {
+    "p": "Entertainment Weekly",
+    "y": 2015,
+    "r": 27,
+    "a": "METZ",
+    "t": "II",
+    "n": 2
+   },
+   {
+    "p": "Consequence of Sound",
+    "y": 2013,
+    "r": 30,
+    "a": "Queens of the Stone Age",
+    "t": "…Like Clockwork",
+    "n": 12
+   },
+   {
+    "p": "Hazel Cills",
+    "y": 2025,
+    "r": null,
+    "a": "PinkPantheress",
+    "t": "Fancy That",
+    "n": 37
+   },
+   {
+    "p": "Pitchfork",
+    "y": 2012,
+    "r": 28,
+    "a": "How to Dress Well",
+    "t": "Total Loss",
+    "n": 12
+   },
+   {
+    "p": "Amanda Petrusich: New Yorker",
+    "y": 2019,
+    "r": null,
+    "a": "75 Dollar Bill",
+    "t": "I Was Real",
+    "n": 8
+   },
+   {
+    "p": "Mikael Wood: Los Angeles Times",
+    "y": 2025,
+    "r": 23,
+    "a": "Zach Top",
+    "t": "Ain't in It for My Health",
+    "n": 4
+   },
+   {
+    "p": "Village Voice: Pazz & Jop",
+    "y": 2016,
+    "r": 67,
+    "a": "NxWorries",
+    "t": "Yes Lawd!",
+    "n": 7
+   },
+   {
+    "p": "AllMusic",
+    "y": 2024,
+    "r": null,
+    "a": "Mdou Moctar",
+    "t": "Funeral for Justice",
+    "n": 28
+   },
+   {
+    "p": "No Ripcord",
+    "y": 2024,
+    "r": 5,
+    "a": "The Last Dinner Party",
+    "t": "Prelude to Ecstasy",
+    "n": 31
+   },
+   {
+    "p": "Consequence of Sound",
+    "y": 2013,
+    "r": 48,
+    "a": "Mutual Benefit",
+    "t": "Love’s Crushing Diamond",
+    "n": 1
+   },
+   {
+    "p": "The Fader",
+    "y": 2022,
+    "r": 16,
+    "a": "Steve Lacy",
+    "t": "Gemini Rights",
+    "n": 26
+   },
+   {
+    "p": "Quietus",
+    "y": 2018,
+    "r": 34,
+    "a": "Mouse On Mars",
+    "t": "Dimensional People",
+    "n": 0
+   },
+   {
+    "p": "Pretty Much Amazing",
+    "y": 2018,
+    "r": 12,
+    "a": "Snail Mail",
+    "t": "Lush",
+    "n": 28
+   },
+   {
+    "p": "Uproxx",
+    "y": 2023,
+    "r": null,
+    "a": "Sexyy Red",
+    "t": "Hood Hottest Princess",
+    "n": 12
+   },
+   {
+    "p": "Clash",
+    "y": 2012,
+    "r": 36,
+    "a": "Julia Holter",
+    "t": "Ekstasis",
+    "n": 16
+   },
+   {
+    "p": "Clash",
+    "y": 2018,
+    "r": 13,
+    "a": "Drake",
+    "t": "Scorpion",
+    "n": 8
+   },
+   {
+    "p": "Stereogum",
+    "y": 2018,
+    "r": 3,
+    "a": "Ariana Grande",
+    "t": "Sweetener",
+    "n": 32
+   },
+   {
+    "p": "Guardian",
+    "y": 2015,
+    "r": 36,
+    "a": "Vince Staples",
+    "t": "Summertime ’06",
+    "n": 32
+   },
+   {
+    "p": "Crack",
+    "y": 2017,
+    "r": 15,
+    "a": "Migos",
+    "t": "Culture",
+    "n": 20
+   },
+   {
+    "p": "Far Out",
+    "y": 2017,
+    "r": 41,
+    "a": "The War on Drugs",
+    "t": "A Deeper Understanding",
+    "n": 36
+   },
+   {
+    "p": "American Songwriter",
+    "y": 2012,
+    "r": 18,
+    "a": "Dwight Yoakam",
+    "t": "3 Pears",
+    "n": 4
+   },
+   {
+    "p": "Under the Radar",
+    "y": 2011,
+    "r": 58,
+    "a": "Memory Tapes",
+    "t": "Player Piano",
+    "n": 0
+   },
+   {
+    "p": "Les Inrocks",
+    "y": 2020,
+    "r": 13,
+    "a": "Benjamin Biolay",
+    "t": "Grand Prix",
+    "n": 0
+   },
+   {
+    "p": "Craig Jenkins: New York",
+    "y": 2017,
+    "r": 1,
+    "a": "Kendrick Lamar",
+    "t": "Damn",
+    "n": 72
+   },
+   {
+    "p": "Exclaim",
+    "y": 2020,
+    "r": 1,
+    "a": "Backxwash",
+    "t": "God Has Nothing to Do with This Leave Him Out of It",
+    "n": 6
+   },
+   {
+    "p": "Les Inrocks",
+    "y": 2011,
+    "r": 80,
+    "a": "Smith & Burrows",
+    "t": "Funny Looking Angels",
+    "n": 0
+   },
+   {
+    "p": "WUOG",
+    "y": 2012,
+    "r": 48,
+    "a": "Josephine Foster",
+    "t": "Blood Rushing",
+    "n": 1
+   },
+   {
+    "p": "Uncut",
+    "y": 2013,
+    "r": 76,
+    "a": "Suuns",
+    "t": "Images du Futur",
+    "n": 1
+   },
+   {
+    "p": "Jordan Cronk",
+    "y": 2017,
+    "r": 2,
+    "a": "Visible Cloaks",
+    "t": "Reassemblage",
+    "n": 3
+   },
+   {
+    "p": "Treble",
+    "y": 2011,
+    "r": 8,
+    "a": "Cut Copy",
+    "t": "Zonoscope",
+    "n": 10
+   },
+   {
+    "p": "Jon Pareles: New York Times",
+    "y": 2018,
+    "r": 4,
+    "a": "Esperanza Spalding",
+    "t": "12 Little Spells",
+    "n": 1
+   },
+   {
+    "p": "Pretty Much Amazing",
+    "y": 2014,
+    "r": 58,
+    "a": "Trust",
+    "t": "Joyland",
+    "n": 0
+   },
+   {
+    "p": "Village Voice: Pazz & Jop",
+    "y": 2013,
+    "r": 27,
+    "a": "Danny Brown",
+    "t": "Old",
+    "n": 14
+   },
+   {
+    "p": "Josh Terry",
+    "y": 2025,
+    "r": null,
+    "a": "Geese",
+    "t": "Getting Killed",
+    "n": 74
+   },
+   {
+    "p": "AllMusic",
+    "y": 2023,
+    "r": null,
+    "a": "The Norwegian Soloists' Choir / Ensemble Allegria / Grete Pedersen",
+    "t": "Bent Sørensen: St Matthew Passion",
+    "n": 0
+   },
+   {
+    "p": "The Forty-Five",
+    "y": 2023,
+    "r": 44,
+    "a": "Miya Folick",
+    "t": "ROACH",
+    "n": 3
+   },
+   {
+    "p": "PopMatters",
+    "y": 2019,
+    "r": 37,
+    "a": "Brittany Howard",
+    "t": "Jaime",
+    "n": 33
+   },
+   {
+    "p": "Stereogum",
+    "y": 2018,
+    "r": 28,
+    "a": "Kali Uchis",
+    "t": "Isolation",
+    "n": 24
+   },
+   {
+    "p": "PopMatters",
+    "y": 2021,
+    "r": 21,
+    "a": "Loraine James",
+    "t": "Reflection",
+    "n": 10
+   },
+   {
+    "p": "Far Out",
+    "y": 2024,
+    "r": 43,
+    "a": "The Spirit Of The Beehive",
+    "t": "You'll Have To Lose Something",
+    "n": 1
+   },
+   {
+    "p": "A.V. Club",
+    "y": 2024,
+    "r": 14,
+    "a": "Father John Misty",
+    "t": "Mahashmashana",
+    "n": 29
+   },
+   {
+    "p": "Gorilla vs. Bear",
+    "y": 2024,
+    "r": 16,
+    "a": "Naemi",
+    "t": "Dust Devil",
+    "n": 2
+   },
+   {
+    "p": "Evan Sawdey: Yardbarker",
+    "y": 2025,
+    "r": 4,
+    "a": "Sudan Archives",
+    "t": "The BPM",
+    "n": 26
+   },
+   {
+    "p": "God Is In The TV",
+    "y": 2024,
+    "r": 16,
+    "a": "Jessica Pratt",
+    "t": "Here in the Pitch",
+    "n": 48
+   },
+   {
+    "p": "Clash",
+    "y": 2011,
+    "r": 29,
+    "a": "Matthew Herbert",
+    "t": "One Pig",
+    "n": 1
+   },
+   {
+    "p": "Billboard",
+    "y": 2020,
+    "r": 30,
+    "a": "Jason Isbell and The 400 Unit",
+    "t": "Reunions",
+    "n": 21
+   },
+   {
+    "p": "The Wire",
+    "y": 2018,
+    "r": 49,
+    "a": "Musarc/Neil Luck",
+    "t": "Bloody Sirens",
+    "n": 0
+   },
+   {
+    "p": "Kelsie Herzog: The Yellow Button",
+    "y": 2024,
+    "r": 2,
+    "a": "Charli XCX",
+    "t": "Brat",
+    "n": 97
+   },
+   {
+    "p": "Les Inrocks",
+    "y": 2016,
+    "r": 5,
+    "a": "PNL",
+    "t": "Dans la légende",
+    "n": 0
+   },
+   {
+    "p": "Gorilla vs. Bear",
+    "y": 2023,
+    "r": 31,
+    "a": "Carlene",
+    "t": "Looking Out My Window",
+    "n": 0
+   },
+   {
+    "p": "Stereogum",
+    "y": 2021,
+    "r": 9,
+    "a": "Polo G",
+    "t": "Hall of Fame",
+    "n": 6
+   },
+   {
+    "p": "Under the Radar",
+    "y": 2021,
+    "r": 96,
+    "a": "Remember Sports",
+    "t": "Like a Stone",
+    "n": 1
+   },
+   {
+    "p": "Decibel",
+    "y": 2024,
+    "r": 37,
+    "a": "Darkthrone",
+    "t": "It Beckons Us All.......",
+    "n": 1
+   },
+   {
+    "p": "Quietus",
+    "y": 2014,
+    "r": 28,
+    "a": "Pharmakon",
+    "t": "Bestial Burden",
+    "n": 6
+   },
+   {
+    "p": "Josh Terry",
+    "y": 2025,
+    "r": null,
+    "a": "Prewn",
+    "t": "System",
+    "n": 3
+   },
+   {
+    "p": "British Vogue",
+    "y": 2020,
+    "r": null,
+    "a": "Moses Sumney",
+    "t": "Græ",
+    "n": 35
+   },
+   {
+    "p": "Chris Richards: Washington Post",
+    "y": 2022,
+    "r": 7,
+    "a": "Kelsey Waldon",
+    "t": "No Regular Dog",
+    "n": 2
+   },
+   {
+    "p": "Spectrum Culture",
+    "y": 2025,
+    "r": 10,
+    "a": "Eiko Ishibashi",
+    "t": "Antigone",
+    "n": 5
+   },
+   {
+    "p": "Uproxx",
+    "y": 2017,
+    "r": 9,
+    "a": "Big Thief",
+    "t": "Capacity",
+    "n": 29
+   },
+   {
+    "p": "A.V. Club",
+    "y": 2020,
+    "r": 7,
+    "a": "Rina Sawayama",
+    "t": "Sawayama",
+    "n": 40
+   },
+   {
+    "p": "The Alternative",
+    "y": 2018,
+    "r": 28,
+    "a": "Mac Miller",
+    "t": "Swimming",
+    "n": 12
+   },
+   {
+    "p": "Amanda Petrusich: New Yorker",
+    "y": 2019,
+    "r": null,
+    "a": "Purple Mountains",
+    "t": "Purple Mountains",
+    "n": 38
+   },
+   {
+    "p": "Death and Taxes",
+    "y": 2012,
+    "r": null,
+    "a": "Minotaur Shock",
+    "t": "Orchard",
+    "n": 0
+   },
+   {
+    "p": "The Wire",
+    "y": 2025,
+    "r": 5,
+    "a": "DJ Haram",
+    "t": "Beside Myself",
+    "n": 3
+   },
+   {
+    "p": "Kerrang!",
+    "y": 2025,
+    "r": 32,
+    "a": "Split Chain",
+    "t": "Motionblur",
+    "n": 0
+   },
+   {
+    "p": "Abeni Jones: Autostraddle",
+    "y": 2021,
+    "r": null,
+    "a": "Arca",
+    "t": "KICK ii",
+    "n": 1
+   },
+   {
+    "p": "Antiquiet",
+    "y": 2011,
+    "r": 3,
+    "a": "The Black Keys",
+    "t": "El Camino",
+    "n": 18
+   },
+   {
+    "p": "Sasha Frere-Jones",
+    "y": 2018,
+    "r": null,
+    "a": "Joana Gama & Luís Fernandes",
+    "t": "At the Still Point of the Turning World",
+    "n": 0
+   },
+   {
+    "p": "Brooklyn Vegan",
+    "y": 2025,
+    "r": 33,
+    "a": "End It",
+    "t": "Wrong Side Of Heaven",
+    "n": 2
+   },
+   {
+    "p": "Jordan Cronk",
+    "y": 2019,
+    "r": 6,
+    "a": "Kim Gordon",
+    "t": "No Home Record",
+    "n": 12
+   },
+   {
+    "p": "AllMusic",
+    "y": 2018,
+    "r": null,
+    "a": "Autechre",
+    "t": "NTS Sessions 1-4",
+    "n": 5
+   },
+   {
+    "p": "Louder Than War",
+    "y": 2025,
+    "r": 96,
+    "a": "Zack Keim",
+    "t": "Battery Lane",
+    "n": 0
+   },
+   {
+    "p": "Pretty Much Amazing",
+    "y": 2014,
+    "r": 12,
+    "a": "Flying Lotus",
+    "t": "You’re Dead!",
+    "n": 21
+   },
+   {
+    "p": "NME",
+    "y": 2018,
+    "r": 6,
+    "a": "Shame",
+    "t": "Songs of Praise",
+    "n": 14
+   },
+   {
+    "p": "The Skinny",
+    "y": 2020,
+    "r": 5,
+    "a": "Rina Sawayama",
+    "t": "Sawayama",
+    "n": 40
+   },
+   {
+    "p": "Gorilla vs. Bear",
+    "y": 2018,
+    "r": 19,
+    "a": "Sun June",
+    "t": "Years",
+    "n": 1
+   },
+   {
+    "p": "NPR Music",
+    "y": 2023,
+    "r": null,
+    "a": "Allison Miller",
+    "t": "Rivers In Our Veins",
+    "n": 0
+   },
+   {
+    "p": "Drowned in Sound",
+    "y": 2011,
+    "r": 21,
+    "a": "Colin Stetson",
+    "t": "New History Warfare Vol. 2: Judges",
+    "n": 12
+   },
+   {
+    "p": "Atwood Magazine",
+    "y": 2023,
+    "r": null,
+    "a": "Hozier",
+    "t": "Unreal Unearth",
+    "n": 8
+   },
+   {
+    "p": "Slant",
+    "y": 2019,
+    "r": 25,
+    "a": "Bonnie “Prince” Billy",
+    "t": "I Made a Place",
+    "n": 1
+   },
+   {
+    "p": "Clash",
+    "y": 2016,
+    "r": 33,
+    "a": "NZCA Lines",
+    "t": "Infinite Summer",
+    "n": 1
+   },
+   {
+    "p": "AllMusic",
+    "y": 2023,
+    "r": null,
+    "a": "Karol G",
+    "t": "Mañana Será Bonito",
+    "n": 9
+   },
+   {
+    "p": "Beats Per Minute",
+    "y": 2012,
+    "r": 23,
+    "a": "Killer Mike",
+    "t": "R.A.P. Music",
+    "n": 29
+   },
+   {
+    "p": "Jim DeRogatis: Sound Opinions",
+    "y": 2025,
+    "r": 3,
+    "a": "Sprints",
+    "t": "All That Is Over",
+    "n": 5
+   }
+  ],
+  "artists": [
+   {
+    "a": "Urge Overkill",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Liam Finn",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Mica Levi",
+    "y": 2014,
+    "n": 4,
+    "by": 2024,
+    "bn": 1
+   },
+   {
+    "a": "Grails",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Obake",
+    "y": 2011,
+    "n": 1,
+    "by": 2014,
+    "bn": 1
+   },
+   {
+    "a": "Brazzaville",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Nicola Roberts",
+    "y": 2011,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Chris Darrow",
+    "y": 2013,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "San Francisco Symphony/Michael Tilson Thomas",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Gruff Rhys",
+    "y": 2014,
+    "n": 4,
+    "by": 2016,
+    "bn": 1
+   },
+   {
+    "a": "Robyn Hitchcock",
+    "y": 2014,
+    "n": 1,
+    "by": 2017,
+    "bn": 3
+   },
+   {
+    "a": "Klara Lewis",
+    "y": 2014,
+    "n": 1,
+    "by": 2016,
+    "bn": 4
+   },
+   {
+    "a": "Richard Skelton",
+    "y": 2012,
+    "n": 2,
+    "by": 2018,
+    "bn": 1
+   },
+   {
+    "a": "Puro Instinct",
+    "y": 2011,
+    "n": 2,
+    "by": 2016,
+    "bn": 1
+   },
+   {
+    "a": "Rick Ross",
+    "y": 2012,
+    "n": 7,
+    "by": 2017,
+    "bn": 2
+   },
+   {
+    "a": "Jhené Aiko",
+    "y": 2014,
+    "n": 1,
+    "by": 2017,
+    "bn": 1
+   },
+   {
+    "a": "Shotgun Jimmie",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Mediafired",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "The Cinematic Orchestra",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Jeremih",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Greenberger Greenberg Cebar",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Sufjan Stevens",
+    "y": 2012,
+    "n": 1,
+    "by": 2015,
+    "bn": 36
+   },
+   {
+    "a": "Van Hunt",
+    "y": 2015,
+    "n": 1,
+    "by": 2017,
+    "bn": 1
+   },
+   {
+    "a": "Django",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "BRNS",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Diamond Rugs",
+    "y": 2012,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "DJ Esco & Future",
+    "y": 2015,
+    "n": 4,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Hype Williams",
+    "y": 2011,
+    "n": 4,
+    "by": 2017,
+    "bn": 1
+   },
+   {
+    "a": "Okkervil River",
+    "y": 2011,
+    "n": 4,
+    "by": 2013,
+    "bn": 4
+   },
+   {
+    "a": "Migos",
+    "y": 2013,
+    "n": 2,
+    "by": 2014,
+    "bn": 1
+   },
+   {
+    "a": "Katy B",
+    "y": 2011,
+    "n": 11,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Schoolboy Q",
+    "y": 2014,
+    "n": 5,
+    "by": 2016,
+    "bn": 11
+   },
+   {
+    "a": "Horrendous",
+    "y": 2014,
+    "n": 1,
+    "by": 2015,
+    "bn": 2
+   },
+   {
+    "a": "Tropic of Cancer",
+    "y": 2013,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Damon Albarn",
+    "y": 2014,
+    "n": 11,
+    "by": 2021,
+    "bn": 9
+   },
+   {
+    "a": "Chief Keef",
+    "y": 2013,
+    "n": 1,
+    "by": 2017,
+    "bn": 2
+   },
+   {
+    "a": "Nicki Minaj",
+    "y": 2012,
+    "n": 4,
+    "by": 2014,
+    "bn": 3
+   },
+   {
+    "a": "Aline",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Joey + Rory",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Tinashe",
+    "y": 2015,
+    "n": 1,
+    "by": 2019,
+    "bn": 2
+   },
+   {
+    "a": "Emmy the Great",
+    "y": 2011,
+    "n": 2,
+    "by": 2016,
+    "bn": 1
+   },
+   {
+    "a": "Linkoban",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "King Creosote & Jon Hopkins",
+    "y": 2011,
+    "n": 12,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Ben UFO",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Swans",
+    "y": 2012,
+    "n": 32,
+    "by": 2013,
+    "bn": 1
+   },
+   {
+    "a": "Paramore",
+    "y": 2013,
+    "n": 3,
+    "by": 2017,
+    "bn": 19
+   },
+   {
+    "a": "Lonnie Holley",
+    "y": 2013,
+    "n": 1,
+    "by": 2018,
+    "bn": 6
+   },
+   {
+    "a": "Lescop",
+    "y": 2012,
+    "n": 1,
+    "by": 2016,
+    "bn": 1
+   },
+   {
+    "a": "Joey Bada$$",
+    "y": 2012,
+    "n": 2,
+    "by": 2017,
+    "bn": 6
+   },
+   {
+    "a": "Citizens",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Roll The Dice",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "The Hotelier",
+    "y": 2014,
+    "n": 1,
+    "by": 2016,
+    "bn": 8
+   },
+   {
+    "a": "D/P/I",
+    "y": 2014,
+    "n": 1,
+    "by": 2015,
+    "bn": 1
+   },
+   {
+    "a": "Coasting",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Pinkshinyultrablast",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Eric Church",
+    "y": 2011,
+    "n": 7,
+    "by": 2014,
+    "bn": 5
+   },
+   {
+    "a": "Young Thug",
+    "y": 2013,
+    "n": 1,
+    "by": 2015,
+    "bn": 10
+   },
+   {
+    "a": "Jay-Z and Kanye West",
+    "y": 2011,
+    "n": 37,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Wiley",
+    "y": 2014,
+    "n": 2,
+    "by": 2017,
+    "bn": 4
+   },
+   {
+    "a": "King Midas Sound & Fennesz",
+    "y": 2015,
+    "n": 3,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Pusha T",
+    "y": 2015,
+    "n": 2,
+    "by": 2018,
+    "bn": 50
+   },
+   {
+    "a": "King Louie",
+    "y": 2013,
+    "n": 1,
+    "by": 2014,
+    "bn": 1
+   },
+   {
+    "a": "Daymé Arocena",
+    "y": 2015,
+    "n": 1,
+    "by": 2017,
+    "bn": 1
+   },
+   {
+    "a": "The Coup",
+    "y": 2012,
+    "n": 3,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Niki & The Dove",
+    "y": 2012,
+    "n": 3,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Milo",
+    "y": 2014,
+    "n": 1,
+    "by": 2015,
+    "bn": 1
+   },
+   {
+    "a": "A$AP Rocky",
+    "y": 2013,
+    "n": 6,
+    "by": 2015,
+    "bn": 7
+   },
+   {
+    "a": "Duran Duran",
+    "y": 2015,
+    "n": 1,
+    "by": 2021,
+    "bn": 4
+   },
+   {
+    "a": "Garden of Elks",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Soulsavers",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Harvey Presents Locussolus",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "The John Lurie National Orchestra",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Tribulation",
+    "y": 2015,
+    "n": 2,
+    "by": 2018,
+    "bn": 4
+   },
+   {
+    "a": "Title Fight",
+    "y": 2011,
+    "n": 1,
+    "by": 2012,
+    "bn": 1
+   },
+   {
+    "a": "You Blew It!",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Patti Smith",
+    "y": 2012,
+    "n": 3,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Phosphorescent",
+    "y": 2013,
+    "n": 11,
+    "by": 2018,
+    "bn": 7
+   },
+   {
+    "a": "PAPA",
+    "y": 2011,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Jim White",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Kelis",
+    "y": 2014,
+    "n": 4,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "My Bloody Valentine",
+    "y": 2013,
+    "n": 23,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Travis Scott",
+    "y": 2015,
+    "n": 4,
+    "by": 2016,
+    "bn": 4
+   },
+   {
+    "a": "Jeffrey Lewis",
+    "y": 2011,
+    "n": 1,
+    "by": 2015,
+    "bn": 2
+   },
+   {
+    "a": "RP Boo",
+    "y": 2015,
+    "n": 4,
+    "by": 2018,
+    "bn": 1
+   },
+   {
+    "a": "Kerridge",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "ZS",
+    "y": 2015,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Don Williams",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Keaton Henson",
+    "y": 2014,
+    "n": 1,
+    "by": 2020,
+    "bn": 1
+   },
+   {
+    "a": "Adrian Sherwood",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Khruangbin",
+    "y": 2015,
+    "n": 1,
+    "by": 2018,
+    "bn": 9
+   },
+   {
+    "a": "Jason Isbell and The 400 Unit",
+    "y": 2012,
+    "n": 1,
+    "by": 2013,
+    "bn": 5
+   },
+   {
+    "a": "Jonny Fritz",
+    "y": 2013,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Pops Staples",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Ry Cooder",
+    "y": 2012,
+    "n": 1,
+    "by": 2018,
+    "bn": 3
+   },
+   {
+    "a": "The Pharmacy",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Outfit",
+    "y": 2015,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Morphosis",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Peaking Lights",
+    "y": 2012,
+    "n": 5,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Men, The",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "White Denim",
+    "y": 2013,
+    "n": 3,
+    "by": 2016,
+    "bn": 2
+   },
+   {
+    "a": "Rome Fortune",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Heterotic",
+    "y": 2013,
+    "n": 1,
+    "by": 2014,
+    "bn": 1
+   },
+   {
+    "a": "Black Sabbath",
+    "y": 2013,
+    "n": 3,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Disasterpeace",
+    "y": 2015,
+    "n": 3,
+    "by": 2016,
+    "bn": 1
+   },
+   {
+    "a": "Gauntlet Hair",
+    "y": 2013,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Guantanamo Baywatch",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Father",
+    "y": 2015,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Theo Croker",
+    "y": 2014,
+    "n": 1,
+    "by": 2021,
+    "bn": 1
+   },
+   {
+    "a": "Mitski",
+    "y": 2014,
+    "n": 1,
+    "by": 2016,
+    "bn": 30
+   },
+   {
+    "a": "Eat Lights Become Lights",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Young Widows",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "The Minutes",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Woods",
+    "y": 2014,
+    "n": 1,
+    "by": 2016,
+    "bn": 2
+   },
+   {
+    "a": "The Lost Rivers",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Matana Roberts",
+    "y": 2011,
+    "n": 3,
+    "by": 2013,
+    "bn": 5
+   },
+   {
+    "a": "Orval Carlos Sibelius",
+    "y": 2013,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Linkwood",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "True Widow",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "The Bohman Brothers",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Thundercat",
+    "y": 2015,
+    "n": 4,
+    "by": 2017,
+    "bn": 29
+   },
+   {
+    "a": "Golden Teacher",
+    "y": 2015,
+    "n": 1,
+    "by": 2017,
+    "bn": 1
+   },
+   {
+    "a": "Comanechi",
+    "y": 2013,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "John Coltrane",
+    "y": 2014,
+    "n": 1,
+    "by": 2018,
+    "bn": 3
+   },
+   {
+    "a": "Inverloch",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Glen Hansard",
+    "y": 2015,
+    "n": 1,
+    "by": 2023,
+    "bn": 1
+   },
+   {
+    "a": "Trivium",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Future",
+    "y": 2014,
+    "n": 3,
+    "by": 2015,
+    "bn": 20
+   },
+   {
+    "a": "Primus",
+    "y": 2011,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Tycho",
+    "y": 2011,
+    "n": 1,
+    "by": 2016,
+    "bn": 1
+   },
+   {
+    "a": "Joe McKee",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "White Suns",
+    "y": 2012,
+    "n": 1,
+    "by": 2014,
+    "bn": 1
+   },
+   {
+    "a": "Wooden Wand",
+    "y": 2013,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "NehruvianDoom",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "OBN IIIs",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Motion Sickness of Time Travel",
+    "y": 2011,
+    "n": 1,
+    "by": 2012,
+    "bn": 3
+   },
+   {
+    "a": "Brian Blade & The Fellowship Band",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "The Do",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "The Flaming Lips",
+    "y": 2011,
+    "n": 1,
+    "by": 2012,
+    "bn": 2
+   },
+   {
+    "a": "Donnie Trumpet & The Social Experiment",
+    "y": 2015,
+    "n": 18,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Birdy Nam Nam",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "John Foxx and the Maths",
+    "y": 2013,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Sam Flax",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Elvis Perkins",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "DJ Nigga Fox",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Otis Brown III",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Ramona Lisa",
+    "y": 2014,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Thåström",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Derek Piotr",
+    "y": 2013,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "James Ferraro",
+    "y": 2011,
+    "n": 6,
+    "by": 2013,
+    "bn": 2
+   },
+   {
+    "a": "Scott Walker",
+    "y": 2012,
+    "n": 11,
+    "by": 2016,
+    "bn": 1
+   },
+   {
+    "a": "Baltic Fleet",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "British Sea Power",
+    "y": 2013,
+    "n": 1,
+    "by": 2017,
+    "bn": 2
+   },
+   {
+    "a": "Steve Mason",
+    "y": 2013,
+    "n": 2,
+    "by": 2016,
+    "bn": 2
+   },
+   {
+    "a": "Molly Nilsson",
+    "y": 2015,
+    "n": 1,
+    "by": 2017,
+    "bn": 1
+   },
+   {
+    "a": "Willie the Kid & Bronze Nazareth",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Tweens",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Anthony Hamilton",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Bare Wires",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "PJ Harvey",
+    "y": 2011,
+    "n": 59,
+    "by": 2016,
+    "bn": 9
+   },
+   {
+    "a": "Common",
+    "y": 2011,
+    "n": 1,
+    "by": 2016,
+    "bn": 1
+   },
+   {
+    "a": "Earth",
+    "y": 2014,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Dana Buoy",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Klub des Loosers",
+    "y": 2012,
+    "n": 1,
+    "by": 2020,
+    "bn": 1
+   },
+   {
+    "a": "Laura Veirs",
+    "y": 2013,
+    "n": 1,
+    "by": 2018,
+    "bn": 3
+   },
+   {
+    "a": "Lindstrøm",
+    "y": 2012,
+    "n": 3,
+    "by": 2017,
+    "bn": 1
+   },
+   {
+    "a": "Zeus",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Korn",
+    "y": 2011,
+    "n": 1,
+    "by": 2019,
+    "bn": 1
+   },
+   {
+    "a": "Jenny Hval & Susanna",
+    "y": 2014,
+    "n": 4,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "D’Angelo and The Vanguard",
+    "y": 2014,
+    "n": 6,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "John Fullbright",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Patrick Watson",
+    "y": 2015,
+    "n": 1,
+    "by": 2025,
+    "bn": 2
+   },
+   {
+    "a": "The Men",
+    "y": 2011,
+    "n": 6,
+    "by": 2012,
+    "bn": 16
+   },
+   {
+    "a": "Errors",
+    "y": 2015,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Quakers",
+    "y": 2012,
+    "n": 1,
+    "by": 2020,
+    "bn": 1
+   },
+   {
+    "a": "Dan Deacon",
+    "y": 2012,
+    "n": 9,
+    "by": 2015,
+    "bn": 2
+   },
+   {
+    "a": "Ryan Bingham",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Soap & Skin",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Air Drops",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Grave",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Jonathan Johansson",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Sleater-Kinney",
+    "y": 2015,
+    "n": 29,
+    "by": 2019,
+    "bn": 12
+   },
+   {
+    "a": "Run the Jewels",
+    "y": 2014,
+    "n": 28,
+    "by": 2017,
+    "bn": 13
+   },
+   {
+    "a": "Cerebral Ballzy",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Vijay Iyer Sextet",
+    "y": 2015,
+    "n": 2,
+    "by": 2017,
+    "bn": 5
+   },
+   {
+    "a": "Velvet Underground",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Syclops",
+    "y": 2013,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Bang On!",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Sébastien Tellier",
+    "y": 2012,
+    "n": 1,
+    "by": 2014,
+    "bn": 1
+   },
+   {
+    "a": "Grimes",
+    "y": 2015,
+    "n": 33,
+    "by": 2020,
+    "bn": 20
+   },
+   {
+    "a": "Paranoid London",
+    "y": 2015,
+    "n": 1,
+    "by": 2024,
+    "bn": 1
+   },
+   {
+    "a": "Tink",
+    "y": 2015,
+    "n": 1,
+    "by": 2023,
+    "bn": 1
+   },
+   {
+    "a": "Franz Ferdinand",
+    "y": 2013,
+    "n": 3,
+    "by": 2018,
+    "bn": 2
+   },
+   {
+    "a": "Dog Day",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Little Dragon",
+    "y": 2014,
+    "n": 3,
+    "by": 2017,
+    "bn": 2
+   },
+   {
+    "a": "Broadcast",
+    "y": 2013,
+    "n": 1,
+    "by": 2022,
+    "bn": 1
+   },
+   {
+    "a": "Amy Winehouse",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Decapitated",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Meshuggah",
+    "y": 2012,
+    "n": 1,
+    "by": 2022,
+    "bn": 2
+   },
+   {
+    "a": "Iceage",
+    "y": 2013,
+    "n": 5,
+    "by": 2014,
+    "bn": 7
+   },
+   {
+    "a": "Light for Fire",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Shabazz Palaces",
+    "y": 2011,
+    "n": 31,
+    "by": 2014,
+    "bn": 15
+   },
+   {
+    "a": "Public Image Ltd.",
+    "y": 2015,
+    "n": 1,
+    "by": 2023,
+    "bn": 1
+   },
+   {
+    "a": "You Me At Six",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Palma Violets",
+    "y": 2013,
+    "n": 4,
+    "by": 2015,
+    "bn": 1
+   },
+   {
+    "a": "The Budos Band",
+    "y": 2014,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Big Sean",
+    "y": 2015,
+    "n": 2,
+    "by": 2017,
+    "bn": 1
+   },
+   {
+    "a": "ANTEMASQUE",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Torn Hawk",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "The Eccentronic Research Council",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "The Naked and Famous",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Suzanne Kraft",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Low",
+    "y": 2011,
+    "n": 6,
+    "by": 2013,
+    "bn": 4
+   },
+   {
+    "a": "The Spinto Band",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "LA Vampires with Maria Minerva",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Little Big Town",
+    "y": 2012,
+    "n": 1,
+    "by": 2017,
+    "bn": 1
+   },
+   {
+    "a": "Earl Sweatshirt",
+    "y": 2013,
+    "n": 17,
+    "by": 2015,
+    "bn": 16
+   },
+   {
+    "a": "Yuck",
+    "y": 2011,
+    "n": 24,
+    "by": 2013,
+    "bn": 1
+   },
+   {
+    "a": "Hanna Lintu, Autustin Hadelich & Royal Liverpool Philharmonic",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Manic Street Preachers",
+    "y": 2014,
+    "n": 6,
+    "by": 2018,
+    "bn": 5
+   },
+   {
+    "a": "Grimes",
+    "y": 2012,
+    "n": 36,
+    "by": 2015,
+    "bn": 33
+   },
+   {
+    "a": "Ponytail",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Clams Casino",
+    "y": 2011,
+    "n": 12,
+    "by": 2012,
+    "bn": 3
+   },
+   {
+    "a": "Dom Kennedy",
+    "y": 2012,
+    "n": 1,
+    "by": 2013,
+    "bn": 1
+   },
+   {
+    "a": "Chris Forsyth",
+    "y": 2013,
+    "n": 2,
+    "by": 2019,
+    "bn": 1
+   },
+   {
+    "a": "Three Trapped Tigers",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Eek!",
+    "y": 2015,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "We Lost the Sea",
+    "y": 2015,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Mark Barrott",
+    "y": 2014,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Spaceghostpurrp",
+    "y": 2011,
+    "n": 1,
+    "by": 2012,
+    "bn": 2
+   },
+   {
+    "a": "King Tuff",
+    "y": 2012,
+    "n": 5,
+    "by": 2014,
+    "bn": 1
+   },
+   {
+    "a": "Slaughterhouse",
+    "y": 2012,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "alt-J",
+    "y": 2014,
+    "n": 5,
+    "by": 2017,
+    "bn": 7
+   },
+   {
+    "a": "The xx",
+    "y": 2012,
+    "n": 28,
+    "by": 2017,
+    "bn": 23
+   },
+   {
+    "a": "Mastodon",
+    "y": 2014,
+    "n": 1,
+    "by": 2017,
+    "bn": 3
+   },
+   {
+    "a": "New Look",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Black Breath",
+    "y": 2012,
+    "n": 2,
+    "by": null,
+    "bn": 0
+   },
+   {
+    "a": "Swans",
+    "y": 2013,
+    "n": 1,
+    "by": 2014,
+    "bn": 21
+   },
+   {
+    "a": "Membranes",
+    "y": 2015,
+    "n": 1,
+    "by": 2019,
+    "bn": 1
+   },
+   {
+    "a": "Beyoncé",
+    "y": 2013,
+    "n": 3,
+    "by": 2016,
+    "bn": 41
+   },
+   {
+    "a": "13 & God",
+    "y": 2011,
+    "n": 1,
+    "by": null,
+    "bn": 0
+   }
+  ]
+ }
+}
